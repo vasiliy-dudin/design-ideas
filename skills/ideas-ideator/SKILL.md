@@ -1,6 +1,6 @@
 ---
 name: ideas-ideator
-description: "Use when a product designer needs many solution ideas for a product or UX problem: a user pain, a business goal, a weak flow, a feature to invent, where to place elements on a screen, or which component or interaction pattern to use. Input can be text, screenshots, a Figma file, code or research notes. Frames the problem, then generates ideas with TRIZ, morphological analysis, SCAMPER, analogies and other methods. Skip for visual styling (colors, typography, spacing) and for ranking an existing list of ideas (use ideas-evaluator)."
+description: "Use when a product designer wants many solution ideas for a product or UX problem: a user pain, a business goal, a weak or long flow, a feature to invent, where to place elements or navigation, or which component or interaction pattern to use. Triggers: \"give me ideas\", \"how could we solve\", \"what features could we build\", \"where should this go\", \"накидай идей\", \"как решить эту проблему\", \"какие фичи сделать\", \"куда это поставить\". Input may be text, screenshots, Figma, code or research notes. Keywords: TRIZ, ТРИЗ, contradictions, morphological analysis, SCAMPER, ideation. Not for visual styling (colors, typography, spacing) or for choosing among existing ideas (ideas-evaluator)."
 license: MIT
 metadata:
   version: "0.1.0"
@@ -67,7 +67,7 @@ List the chosen methods with one line each on why.
 
 ## Step 4: Generate
 
-Load each method's reference file before using it. Rules:
+Load each method's reference file before using it. In quick mode, read only the files of the methods you chose; in the principle files, read only the principles you will use when the environment can search inside files. Rules:
 
 - Apply the method's mechanics and name the source of each idea: `TRIZ #1 Segmentation`, `Separation in time`, `Morph A2-B3-C1`, `SCAMPER: Eliminate`, `Analogy: airline check-in`.
 - Contradiction matrix cells come only from [references/triz-matrix.md](references/triz-matrix.md). Never recall them from memory.
@@ -76,6 +76,7 @@ Load each method's reference file before using it. Rules:
 - Include ideas beyond the screen: content, process, pricing, support, notifications, offline touchpoints, when they solve the framed problem.
 - Ideas must fit this product and screen. Generic advice ("improve onboarding") is not an idea.
 - No criticism, scoring or feasibility debate yet. Park doubts for evaluation.
+- Do not generate deceptive or manipulative patterns: fake urgency, hidden costs, forced continuity, confirmshaming, pre-checked consent. "No criticism" is about feasibility, not ethics.
 - If an idea only trades one quality for another, keep it but mark it `compromise`.
 - Merge near-duplicates. Check that the ideas spread across different directions, not ten variants of one.
 
@@ -86,7 +87,7 @@ Load each method's reference file before using it. Rules:
 3. Hand off: offer to run the `ideas-evaluator` skill on the full list to filter, score and rank. If that skill is not available, say so and give the shortlist as the result.
 4. Deep mode: if the environment can write files, offer to save the report as `design-ideas/YYYY-MM-DD-<topic>.md`.
 
-Output format: [references/output-template.md](references/output-template.md).
+Output format: [references/output-template.md](references/output-template.md). A shortened real answer: [references/example.md](references/example.md).
 
 ## Pitfalls
 
@@ -103,5 +104,5 @@ Output format: [references/output-template.md](references/output-template.md).
 - [ ] Frame complete, with IFR and at least one contradiction where one exists
 - [ ] Methods from at least two of the three kinds, each with a reason
 - [ ] Every idea has ID, source, tag and the problem it solves
-- [ ] Zero-UI ideas present; at least a quarter `N` or `W`
+- [ ] Zero-UI ideas present; at least a quarter `N` or `W`; no deceptive patterns
 - [ ] Directions, shortlist and handoff to ideas-evaluator

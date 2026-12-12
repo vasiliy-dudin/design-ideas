@@ -7,58 +7,87 @@ Classical Altshuller matrix, 39 x 39. Cell data from sampil/triz-skill (taken fr
 ## How to use
 
 1. Write the technical contradiction: improving parameter A worsens parameter B.
-2. Map A and B to 1-2 candidate parameters each, using the product meanings below.
-3. Find row A (improving) and the entry for column B (worsening). The numbers are inventive principles, most frequently successful first.
-4. Read those principles in triz-principles-1-20.md and triz-principles-21-40.md and turn each into concrete ideas for this product.
-5. If the cell is empty, or A and B are the same parameter, you have a physical contradiction: use the separation principles in triz-core.md.
+2. Check the product contradiction table below first. If your contradiction is there, use its parameters and cell.
+3. Otherwise map A and B to 1-2 candidate parameters each, using the product meanings. Prefer parameters marked `direct`; use `metaphor` ones only when nothing else fits.
+4. Find row A (improving) and the entry for column B (worsening). The numbers are inventive principles, listed in the order the classical matrix gives them.
+5. Read those principles in triz-principles-1-20.md and triz-principles-21-40.md and turn each into concrete ideas for this product.
+6. If A and B are the same parameter, it is a physical contradiction: use the separation principles in triz-core.md.
+7. If the cell is empty, the matrix has no recommendation for that pair. Try the other candidate parameters, then use the product-friendly principles below and the separation principles.
 
-The matrix was built from engineering patents. On software and product problems its hits are useful less often (Darrell Mann estimates under 20% relevance for software). Treat a cell as a starting hint, then also scan the frequently used principles below and the full principle list.
+The matrix was built from engineering patents. On software and product problems its hits are useful less often (Darrell Mann estimates under 20% relevance for software). Treat a cell as a starting hint, then also scan the product-friendly principles.
 
-Most frequent principles across all 1248 filled cells: #35 Parameter changes / Изменение физико-химических параметров (413), #10 Preliminary action / Предварительное действие (274), #1 Segmentation / Дробление (232), #28 Mechanics substitution / Замена механической схемы (229), #2 Taking out / Вынесение (222), #18 Mechanical vibration / Механические колебания (163), #15 Dynamics / Динамичность (159), #19 Periodic action / Периодическое действие (158), #32 Color changes / Изменение окраски (147), #13 The other way round / Наоборот (141), #26 Copying / Копирование (140), #3 Local quality / Местное качество (127), #27 Cheap short-living objects / Дешёвая недолговечность взамен дорогой долговечности (122), #29 Pneumatics and hydraulics / Использование пневмо- и гидроконструкций (118), #34 Discarding and recovering / Отброс и регенерация частей (105).
+**Product-friendly principles** (editorial selection, not from the matrix data): #1 Segmentation / Дробление, #2 Taking out / Вынесение, #3 Local quality / Местное качество, #5 Merging / Объединение, #6 Universality / Универсальность, #7 Nested doll / Матрёшка, #10 Preliminary action / Предварительное действие, #11 Beforehand cushioning / Заранее подложенная подушка, #13 The other way round / Наоборот, #15 Dynamics / Динамичность, #17 Another dimension / Переход в другое измерение, #22 Blessing in disguise / Обратить вред в пользу, #23 Feedback / Обратная связь, #24 Intermediary / Посредник, #25 Self-service / Самообслуживание, #26 Copying / Копирование, #28 Mechanics substitution / Замена механической схемы, #32 Color changes / Изменение окраски, #34 Discarding and recovering / Отброс и регенерация частей, #35 Parameter changes / Изменение физико-химических параметров.
+
+Most frequent principles across all 1248 filled cells, for reference (several are physical and transfer only as metaphors): #35 Parameter changes / Изменение физико-химических параметров (413), #10 Preliminary action / Предварительное действие (274), #1 Segmentation / Дробление (232), #28 Mechanics substitution / Замена механической схемы (229), #2 Taking out / Вынесение (222), #18 Mechanical vibration / Механические колебания (163), #15 Dynamics / Динамичность (159), #19 Periodic action / Периодическое действие (158), #32 Color changes / Изменение окраски (147), #13 The other way round / Наоборот (141), #26 Copying / Копирование (140), #3 Local quality / Местное качество (127), #27 Cheap short-living objects / Дешёвая недолговечность взамен дорогой долговечности (122), #29 Pneumatics and hydraulics / Использование пневмо- и гидроконструкций (118), #34 Discarding and recovering / Отброс и регенерация частей (105).
+
+## Product contradictions / Типовые продуктовые противоречия
+
+Cells below are read from the matrix data by the build script.
+
+| Product contradiction | Improving | Worsening | Principles (from the matrix) |
+|---|---|---|---|
+| Powerful, many features vs simple to use | 35. Adaptability or versatility | 33. Ease of operation | 15, 34, 1, 16 |
+| Powerful, many features vs low system complexity | 35. Adaptability or versatility | 36. Device complexity | 15, 29, 37, 28 |
+| Discoverable actions vs uncluttered screen | 18. Illumination intensity | 36. Device complexity | 6, 32, 13 |
+| Fast, one-tap action vs safe and reversible | 9. Speed | 27. Reliability | 11, 35, 27, 28 |
+| Easy to use vs reliable (no errors) | 33. Ease of operation | 27. Reliability | 17, 27, 8, 40 |
+| Personalized vs private (user data not exposed) | 35. Adaptability or versatility | 23. Loss of substance | 15, 10, 2, 13 |
+| Collect complete data vs low friction | 24. Loss of information | 33. Ease of operation | 27, 22 |
+| Know user state precisely vs low friction | 28. Measurement accuracy | 33. Ease of operation | 1, 13, 17, 34 |
+| Dense, much information vs easy to read and use | 26. Quantity of substance | 33. Ease of operation | 35, 29, 25, 10 |
+| Consistent with the product vs optimal for this case | 13. Stability of the object's composition | 35. Adaptability or versatility | 35, 30, 34, 2 |
+| Easy, guided vs expert productivity | 33. Ease of operation | 39. Productivity | 15, 1, 28 |
+| Automated vs flexible, under user control | 38. Extent of automation | 35. Adaptability or versatility | 27, 4, 1, 35 |
+| Monetization, output vs harm to trust | 39. Productivity | 31. Object-generated harmful factors | 35, 22, 18, 39 |
+| Thorough onboarding vs time to value | 24. Loss of information | 25. Loss of time | 24, 26, 28, 32 |
+| Inform about everything vs no interruptions | 24. Loss of information | 31. Object-generated harmful factors | 10, 21, 22 |
+| Show everything for comparison vs fit the screen | 26. Quantity of substance | 6. Area of stationary object | 2, 18, 40, 4 |
+| Fast results vs precise results | 9. Speed | 29. Manufacturing precision | 10, 28, 32, 25 |
+| Cheap and fast to build vs reliable | 32. Ease of manufacture | 27. Reliability | empty: use separation and the product-friendly list |
 
 ## Parameters / 39 параметров
 
-| # | Classical parameter | Russian name | Product and UX meaning |
-|---|---|---|---|
-| 1 | Weight of moving object | Вес подвижного объекта | Load the user carries through a flow: data to enter, decisions per step |
-| 2 | Weight of stationary object | Вес неподвижного объекта | Weight of permanent parts: fixed chrome, always-on UI, page payload |
-| 3 | Length of moving object | Длина подвижного объекта | Length of the path: number of steps, scroll or pointer travel |
-| 4 | Length of stationary object | Длина неподвижного объекта | Length of static content: page, list or form length |
-| 5 | Area of moving object | Площадь подвижного объекта | Screen area of transient elements: modals, popovers, toasts, sheets |
-| 6 | Area of stationary object | Площадь неподвижного объекта | Screen area of persistent elements: navigation, panels, headers |
-| 7 | Volume of moving object | Объём подвижного объекта | Amount of content flowing through: feed items, uploads, messages |
-| 8 | Volume of stationary object | Объём неподвижного объекта | Amount of stored content: catalog size, history, saved items |
-| 9 | Speed | Скорость | Speed: time to complete a task, response time |
-| 10 | Force | Сила | Force of influence: nudges, prompts, persuasion strength |
-| 11 | Stress or pressure | Напряжение, давление | Pressure on the user: cognitive load, urgency, stress |
-| 12 | Shape | Форма | Shape: layout structure, information architecture, flow topology |
-| 13 | Stability of the object's composition | Устойчивость состава объекта | Stability: consistency of UI and behavior, data integrity, predictability |
-| 14 | Strength | Прочность | Strength: robustness against misuse, errors and edge cases |
-| 15 | Duration of action of moving object | Продолжительность действия подвижного объекта | Useful life of transient things: session length, how long a prompt or feature stays relevant |
-| 16 | Duration of action of stationary object | Продолжительность действия неподвижного объекта | Useful life of persistent things: how long settings, content or a design stay valid |
-| 17 | Temperature | Температура | Emotional temperature: excitement, frustration, engagement intensity |
-| 18 | Illumination intensity | Освещённость | Visibility: salience, prominence, discoverability |
-| 19 | Use of energy by moving object | Энергия, расходуемая подвижным объектом | Effort spent by the active party: user attention, clicks, typing |
-| 20 | Use of energy by stationary object | Энергия, расходуемая неподвижным объектом | Resources the system uses at rest: background cost, maintenance attention |
-| 21 | Power | Мощность | Power: throughput, output per unit of time, power-user productivity |
-| 22 | Loss of energy | Потери энергии | Wasted effort: redundant actions, rework, repeated input |
-| 23 | Loss of substance | Потери вещества | Loss of user assets: lost drafts, carts, data or money |
-| 24 | Loss of information | Потери информации | Loss of information: context lost between steps, hidden or forgotten state |
-| 25 | Loss of time | Потери времени | Loss of time: waiting, delays, idle steps |
-| 26 | Quantity of substance | Количество вещества | Quantity: number of features, options, items or content pieces |
-| 27 | Reliability | Надёжность | Reliability: works as expected every time, trust |
-| 28 | Measurement accuracy | Точность измерения | Measurement accuracy: how well the system or team knows user state and behavior |
-| 29 | Manufacturing precision | Точность изготовления | Output precision: how well results match user intent |
-| 30 | External harm affects the object | Вредные факторы, действующие на объект извне | External harm to the product or user: fraud, abuse, bad input, third-party failures |
-| 31 | Object-generated harmful factors | Вредные факторы, генерируемые самим объектом | Harm the product creates: dark patterns, notification fatigue, privacy leaks, side effects |
-| 32 | Ease of manufacture | Удобство изготовления | Ease of building: development cost and time |
-| 33 | Ease of operation | Удобство эксплуатации | Ease of use |
-| 34 | Ease of repair | Удобство ремонта | Ease of recovery: undo, error recovery, support |
-| 35 | Adaptability or versatility | Адаптивность, универсальность | Adaptability: fits different users, contexts, devices, scale |
-| 36 | Device complexity | Сложность устройства | System complexity: number of elements and relations |
-| 37 | Difficulty of detecting and measuring | Сложность контроля и измерения | Difficulty of understanding or measuring: observability of state for users and the team |
-| 38 | Extent of automation | Степень автоматизации | Level of automation |
-| 39 | Productivity | Производительность | Productivity: useful outcome per effort or time |
+| # | Classical parameter | Russian name | Product and UX meaning | Fit |
+|---|---|---|---|---|
+| 1 | Weight of moving object | Вес подвижного объекта | Load the user carries through a flow: data to enter, decisions per step | metaphor |
+| 2 | Weight of stationary object | Вес неподвижного объекта | Weight of permanent parts: fixed chrome, always-on UI, page payload | metaphor |
+| 3 | Length of moving object | Длина подвижного объекта | Length of the path: number of steps, scroll or pointer travel | direct |
+| 4 | Length of stationary object | Длина неподвижного объекта | Length of static content: page, list or form length | direct |
+| 5 | Area of moving object | Площадь подвижного объекта | Screen area of transient elements: modals, popovers, toasts, sheets | direct |
+| 6 | Area of stationary object | Площадь неподвижного объекта | Screen area of persistent elements: navigation, panels, headers | direct |
+| 7 | Volume of moving object | Объём подвижного объекта | Amount of content flowing through: feed items, uploads, messages | metaphor |
+| 8 | Volume of stationary object | Объём неподвижного объекта | Amount of stored content: catalog size, history, saved items | metaphor |
+| 9 | Speed | Скорость | Speed: time to complete a task, response time | direct |
+| 10 | Force | Сила | Force of influence: nudges, prompts, persuasion strength | metaphor |
+| 11 | Stress or pressure | Напряжение, давление | Pressure on the user: cognitive load, urgency, stress | metaphor |
+| 12 | Shape | Форма | Shape: layout structure, information architecture, flow topology | direct |
+| 13 | Stability of the object's composition | Устойчивость состава объекта | Stability: consistency of UI and behavior, data integrity, predictability | direct |
+| 14 | Strength | Прочность | Strength: robustness against misuse, errors and edge cases | metaphor |
+| 15 | Duration of action of moving object | Продолжительность действия подвижного объекта | Useful life of transient things: session length, how long a prompt or feature stays relevant | metaphor |
+| 16 | Duration of action of stationary object | Продолжительность действия неподвижного объекта | Useful life of persistent things: how long settings, content or a design stay valid | metaphor |
+| 17 | Temperature | Температура | Emotional temperature: excitement, frustration, engagement intensity | metaphor |
+| 18 | Illumination intensity | Освещённость | Visibility: salience, prominence, discoverability | direct |
+| 19 | Use of energy by moving object | Энергия, расходуемая подвижным объектом | Effort spent by the active party: user attention, clicks, typing | metaphor |
+| 20 | Use of energy by stationary object | Энергия, расходуемая неподвижным объектом | Resources the system uses at rest: background cost, maintenance attention | metaphor |
+| 21 | Power | Мощность | Power: throughput, output per unit of time, power-user productivity | direct |
+| 22 | Loss of energy | Потери энергии | Wasted effort: redundant actions, rework, repeated input | direct |
+| 23 | Loss of substance | Потери вещества | Loss of user assets: lost drafts, carts, data or money | direct |
+| 24 | Loss of information | Потери информации | Loss of information: context lost between steps, hidden or forgotten state | direct |
+| 25 | Loss of time | Потери времени | Loss of time: waiting, delays, idle steps | direct |
+| 26 | Quantity of substance | Количество вещества | Quantity: number of features, options, items or content pieces | direct |
+| 27 | Reliability | Надёжность | Reliability: works as expected every time, trust | direct |
+| 28 | Measurement accuracy | Точность измерения | Measurement accuracy: how well the system or team knows user state and behavior | direct |
+| 29 | Manufacturing precision | Точность изготовления | Output precision: how well results match user intent | direct |
+| 30 | External harm affects the object | Вредные факторы, действующие на объект извне | External harm to the product or user: fraud, abuse, bad input, third-party failures | direct |
+| 31 | Object-generated harmful factors | Вредные факторы, генерируемые самим объектом | Harm the product creates: dark patterns, notification fatigue, privacy leaks, side effects | direct |
+| 32 | Ease of manufacture | Удобство изготовления | Ease of building: development cost and time | direct |
+| 33 | Ease of operation | Удобство эксплуатации | Ease of use | direct |
+| 34 | Ease of repair | Удобство ремонта | Ease of recovery: undo, error recovery, support | direct |
+| 35 | Adaptability or versatility | Адаптивность, универсальность | Adaptability: fits different users, contexts, devices, scale | direct |
+| 36 | Device complexity | Сложность устройства | System complexity: number of elements and relations | direct |
+| 37 | Difficulty of detecting and measuring | Сложность контроля и измерения | Difficulty of understanding or measuring: observability of state for users and the team | direct |
+| 38 | Extent of automation | Степень автоматизации | Level of automation | direct |
+| 39 | Productivity | Производительность | Productivity: useful outcome per effort or time | direct |
 
 ## Matrix / Матрица
 

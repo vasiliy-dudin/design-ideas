@@ -8,7 +8,7 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 |---|---|---|
 | A. Feature discovery | Jobs to be done gaps, System operator (9 screens), Trends of evolution, Analogies and pattern transfer | Focal objects, Fantasy techniques, Resource analysis |
 | B. Flow and friction | IFR, Trimming, Separation principles, 40 principles (#1, #2, #10, #13, #15, #25 often fit) | SCAMPER (Eliminate, Combine, Rearrange), Reverse brainstorming |
-| C. Layout and placement | Morphological box (placement parameters), Separation in space and condition, 40 principles (#1, #3, #7, #17) | Analogies from physical spaces, Smart little people |
+| C. Layout, placement and navigation | Morphological box (placement or navigation parameters), Separation in space and condition, 40 principles (#1, #3, #7, #17) | Analogies from physical spaces, Smart little people |
 | D. Component and pattern choice | Morphological box (component parameters), Separation by condition, Contradiction matrix | Pattern transfer from other products, Assumption reversal |
 | E. User vs business conflict | Technical and physical contradictions, Separation principles, Contradiction matrix, Resource analysis | Perspectives, Assumption reversal |
 | F. Metric and growth | Cause chain on the metric, IFR, Trends of evolution, Analogies from other industries | Reverse brainstorming, Constraint shift |
@@ -38,6 +38,7 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | triz-advanced.md | Function analysis and trimming, trends of evolution, su-field and standard solutions (condensed), condensed ARIZ |
 | triz-fantasy.md | Smart little people, fantasy techniques, focal objects |
 | triz-glossary.md | English and Russian names of all TRIZ terms |
+| example.md | A shortened real quick-mode answer |
 | morphological-analysis.md | Morphological box, consistency check, ready parameter sets for layouts and components |
 | other-methods.md | SCAMPER, analogies and pattern transfer, reverse brainstorming, assumption reversal, constraint shift, quantity sprint, perspectives |
 

@@ -15,6 +15,11 @@ Write it in the user's language. Keep tables compact; reasons go to the top idea
 |---|---|---|---|
 | I-05 | ... | Violates "no account changes this quarter" | Scoped to guest users only |
 
+## Triage (only when more than 12 ideas passed the filter)
+- **Keep:** I-01, I-02, I-06 ...
+- **Maybe:** I-08 ...
+- **Drop:** I-15 (duplicate of I-06), I-21 (low value, symptom only) ...
+
 ## Scores
 Weights: user value 25, business value 20, problem fit 20, ease 15, confidence 10, safety 10. Scores are estimates from the available context.
 

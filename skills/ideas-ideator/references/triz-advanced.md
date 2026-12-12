@@ -35,7 +35,7 @@ Good trimming candidates: components with harmful functions, low-value component
 
 ## 2. Trends of evolution / Законы развития технических систем (ЗРТС)
 
-Systems develop along known lines. Find where the product or feature is now on each line, then generate ideas for the next step.
+Systems develop along known lines. Rows marked (Mann) come from Darrell Mann's extended trend list, not from Altshuller's classical laws. Find where the product or feature is now on each line, then generate ideas for the next step.
 
 | Trend | Line of development | Product and UX example |
 |---|---|---|
@@ -49,8 +49,8 @@ Systems develop along known lines. Find where the product or feature is now on e
 | Transition to supersystem | a feature merges into a larger system or platform | Standalone note app -> notes inside the workspace |
 | Transition to micro-level | whole -> parts -> elements -> data | Page-level permissions -> field-level -> data-level |
 | Rhythm coordination | parts work out of sync -> matched rhythms | Notifications timed to user's routine |
-| Segmentation of space and surface | solid -> hollow -> many cavities -> porous | A page -> sections -> modular blocks -> composable components |
-| Increasing use of senses | one channel -> several | Visual only -> plus haptics, sound, voice |
+| Segmentation of space and surface (Mann) | solid -> hollow -> many cavities -> porous | A page -> sections -> modular blocks -> composable components |
+| Increasing use of senses (Mann) | one channel -> several | Visual only -> plus haptics, sound, voice |
 
 For feature discovery, take 3-4 trends and write "next step on this line for our product" for each.
 

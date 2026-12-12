@@ -25,6 +25,7 @@ First describe, then judge.
 | Density | Too many choices at once, or too little information to decide? |
 | Consistency | Does this screen behave unlike similar screens in the product? |
 | Edge states | Empty, loading, error, long content, first use, power use |
+| Access | Can it be used with keyboard only, a screen reader, large text, one hand? Is the focus order the task order? Are tap targets big enough? |
 
 ### Code
 
@@ -104,6 +105,8 @@ Pick the TC where the **main function** of the system is best served and resolve
 
 ### Common product and UX contradictions
 
+Matrix parameters and principles for most of these are in triz-matrix.md, section "Product contradictions".
+
 | Want | But |
 |---|---|
 | Powerful, many features | Simple, easy to learn |
@@ -135,7 +138,7 @@ Pick one primary type for the method selector, and a secondary one if needed.
 |---|---|
 | A. Feature discovery | Find new capabilities or value for users or the business |
 | B. Flow and friction | A task takes too long, too many steps, users drop off or make errors |
-| C. Layout and placement | Where elements go, grouping, order, hierarchy of actions on a screen |
+| C. Layout, placement and navigation | Where elements go on a screen (grouping, order, hierarchy of actions) and where features live in the product (navigation, menus, information architecture) |
 | D. Component and pattern choice | Which control or interaction pattern fits (tabs vs segmented control, modal vs inline, etc.) |
 | E. User vs business conflict | What the business wants hurts the user experience, or the reverse |
 | F. Metric and growth | Move a specific metric: activation, conversion, retention, engagement |

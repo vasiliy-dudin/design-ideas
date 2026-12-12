@@ -13,6 +13,25 @@
 
 Weighted score = sum of (score x weight). Report it on a 1-5 scale with one decimal.
 
+### Anchors
+
+Score against these reference points, not against the other ideas in the list. Example problem: 38% of mobile users abandon a 9-field address form.
+
+| Criterion | Example of 1 | Example of 3 | Example of 5 |
+|---|---|---|---|
+| User value | Rewording the field labels | Removing 3 optional fields | Address arrives from the wallet with no typing |
+| Business value | Nicer error messages that do not change completion | A few points more completion at this step | Abandonment at the step falls sharply, lifting total conversion |
+| Problem fit | A progress bar that makes 9 fields feel shorter (symptom) | Address autocomplete in one field (key cause: typing) | No address form at all for most users (removes the contradiction) |
+| Ease | A custom address-parsing service | Autocomplete via a third-party API | Correct `autocomplete` attributes on existing fields |
+| Confidence | "Users might like a mascot here" | Pattern widely used by similar stores | Field-level analytics show the drop happens at typing |
+| Safety | Removing the phone field when couriers need it | Changing the step order | A change behind a feature flag, easy to roll back |
+
+A list where most scores are 3 or 4 usually means the anchors were not used. Recheck before ranking.
+
+### Triage (more than 12 ideas)
+
+Sort each idea into `keep` (high user value and problem fit), `maybe` (one of the two is high) or `drop` (both low, or a near-duplicate of a better idea). Score only `keep` and `maybe` in full.
+
 Adjust weights when the context says so: early-stage product -> more user value and confidence; mature product with a metric goal -> more business value; tight deadline -> more ease. State any change.
 
 ## Alternative weight sets (sensitivity check)
@@ -57,7 +76,7 @@ Plot ideas on value (user + business) vs effort:
 - Low value, high effort: drop.
 
 ### Pugh matrix
-1. Baseline = the current design. Every criterion for the baseline is 0.
+1. Baseline = the current design, or "doing nothing" (the users' current workaround) for a new feature. Every criterion for the baseline is 0.
 2. For each top idea and criterion, mark + (better), 0 (same), - (worse).
 3. Count pluses and minuses. Do not just sum: an idea with many pluses and one severe minus may need a fix, not a rejection.
 4. Look for hybrids: take the strongest pluses of two ideas and combine them; check whether the hybrid removes the minuses.

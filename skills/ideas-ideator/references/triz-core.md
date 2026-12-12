@@ -13,7 +13,7 @@ Ways to raise ideality, each a direction for ideas:
 - Merge functions (one control does two jobs that never collide).
 - Use free or idle resources (section 3).
 
-**IFR ladder / лестница ИКР.** Write the strongest IFR ("the function is done with no interface"), then relax: done by existing UI with no new elements, done by one small change, done with user help at the moment they already act. Generate at least one idea per rung.
+**IFR ladder / лестница ИКР.** Take the IFR and its relaxed versions from the Frame (problem-framing.md, section 7). Typical rungs: no interface at all; existing UI with no new elements; one small change; user help at the moment they already act. Generate at least one idea per rung.
 
 ## 2. Separation principles / Принципы разрешения физических противоречий
 

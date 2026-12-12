@@ -51,6 +51,19 @@ For T5 in quick mode, the answer must have:
 
 Not run: T2, T3, N2, N3, deep mode, Codex.
 
+## Run after the review fixes (2026-12-12)
+
+| Case | Skill invoked | Cost | Notes |
+|---|---|---|---|
+| T1 | ideas-ideator | $0.52 (was $1.00) | Read only chosen methods; looked up principles by number with search |
+| T5 (14 ideas) | ideas-evaluator | $0.43 | Triage keep/maybe/drop ran; scores used 1 and 5 with reasons |
+| R1 (Russian, export hidden in menu) | ideas-ideator | $0.62 | Answered in Russian, TRIZ terms Russian first ("ИКР / IFR", "Разделение во времени / Separation in time"); used the product contradiction table |
+| R2 (Russian, pricing screen ideas) | ideas-evaluator | $0.42 | Russian trigger phrase worked |
+
+Russian trigger cases:
+- R1: "Накидай идей: пользователи нашего B2B-дашборда не находят функцию экспорта отчётов, она спрятана в меню с тремя точками." -> ideas-ideator
+- R2: "Выбери лучшие из этих идей для экрана оплаты подписки: ... Что делать в первую очередь?" -> ideas-evaluator
+
 ## Overlap with other installed skills
 
 If `thinking-triz` or `ai-agent-skills` are installed, T1-T6 should still pick this plugin's skills, because their descriptions name product and UX problems explicitly. Note any case where another skill wins.

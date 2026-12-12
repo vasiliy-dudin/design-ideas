@@ -52,6 +52,16 @@ Starting points. Replace or add parameters to fit the problem.
 | Trigger | Click or tap, swipe, long press, drag, shortcut, voice, automatic |
 | Scope | One item, several items, everything |
 
+### Navigation and information architecture
+| Parameter | Options |
+|---|---|
+| Entry point | Main navigation, tab bar, contextual link where the need arises, search or command palette, settings, dashboard widget |
+| Depth | Top level, second level, nested inside an object |
+| Grouping logic | By task, by object, by user role, by frequency of use |
+| Label | Noun (object), verb (task), the users' own words from research |
+| Persistence | Always visible, on demand, adaptive (recent or frequent items) |
+| Cross-links | None, related links, shortcuts from other features |
+
 ### Choosing a component or pattern
 | Parameter | Options |
 |---|---|

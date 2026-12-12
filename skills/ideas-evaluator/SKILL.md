@@ -1,6 +1,6 @@
 ---
 name: ideas-evaluator
-description: "Use whenever the user gives two or more product, feature or UX design ideas or concepts and wants to choose: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"how do we test these?\". Filters, scores with stated weights, compares with the current design, checks sensitivity and plans cheap validation for the winners. Works on output of ideas-ideator or any list (workshop notes, stakeholder suggestions, design backlog). Skip for generating new ideas (use ideas-ideator), visual design critique, and engineering backlogs unrelated to design."
+description: "Use when the user has two or more product, feature or UX design ideas or concepts and needs to choose among them: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"how do we test these?\", \"выбери лучшие идеи\", \"что делать в первую очередь\", \"сравни концепции\", \"как проверить идею\". Ideas may come from ideas-ideator or any list: workshop notes, stakeholder suggestions, a design backlog. Keywords: prioritization, scoring, Pugh matrix, RICE, ICE, Kano, validation. Not for generating new ideas (ideas-ideator), visual design critique, or engineering backlogs unrelated to design."
 license: MIT
 metadata:
   version: "0.1.0"
@@ -10,7 +10,7 @@ metadata:
 
 Goal: a defensible choice of the best ideas for one product or UX problem, plus the cheapest way to check them. Keep judgment explicit: every score has a reason, every estimate is labeled as an estimate.
 
-Reply in the user's language.
+Reply in the user's language. Name TRIZ terms (ideality, contradiction, compromise) in both English and Russian, as in the ideas-ideator glossary; when replying in Russian, lead with the Russian term ("идеальность / ideality").
 
 ## Modes
 
@@ -18,7 +18,7 @@ Reply in the user's language.
 |---|---|---|
 | When | The user wants a fast pick | The user asks for depth, the decision is costly, or stakeholders disagree |
 | Criteria and weights | Defaults from criteria.md, stated up front | Proposed, then confirmed or changed by the user |
-| Comparison with current design | Skipped unless asked | Pugh matrix for the top 8 |
+| Comparison with the baseline | Skipped unless asked | Pugh matrix for the top 8 |
 | Sensitivity check | One alternative weight set | Three alternative weight sets |
 | Risk | Riskiest assumption and one test per top idea | Pre-mortem for the top 3, experiment plan |
 
@@ -27,6 +27,8 @@ State the mode in the first line and how to switch.
 ## Step 0: Context
 
 The evaluation needs: the problem, the user, constraints, the success signal and the current solution (baseline). Take them from the ideas-ideator Frame if it exists. Otherwise extract them from the conversation or files; ask at most 2 questions in quick mode. Label anything inferred as an assumption.
+
+If nothing exists yet (a new feature), the baseline is **doing nothing**: what users do today instead (their workaround, a competitor, a spreadsheet). Every idea must beat that.
 
 ## Step 1: Normalize
 
@@ -46,15 +48,18 @@ List each rejected idea with its reason. If a rejected idea has high value, add 
 
 ## Step 3: Score
 
-Use the criteria, 1-5 scales and default weights in [references/criteria.md](references/criteria.md). Score every idea that passed the filter.
+Use the criteria, 1-5 scales, anchors and default weights in [references/criteria.md](references/criteria.md).
 
+**If more than 12 ideas passed the filter, triage first.** Sort every idea into `keep`, `maybe` or `drop` with a one-line reason, using user value and problem fit only. Score `keep` and `maybe` in full; list `drop` ideas with their reason. With 12 or fewer, score all of them.
+
+- Use the whole scale. Compare each score with the anchors in criteria.md, not with the other ideas. Justify every 5 and every 1 in a few words.
 - Give a short reason for each score of the top ideas; a table of numbers is enough for the rest.
 - Scores are estimates made from the available context, not measured facts. Say so once in the output.
 - Mark ideas that only trade one quality for another (`compromise`). Ideas that remove a contradiction score higher on problem fit.
 
 ## Step 4: Compare and stress-test
 
-1. **Pugh matrix** (deep mode or on request): compare the top 8 against the current design, criterion by criterion: better (+), same (0), worse (-).
+1. **Pugh matrix** (deep mode or on request): compare the top 8 against the baseline, criterion by criterion: better (+), same (0), worse (-).
 2. **Sensitivity:** re-rank with alternative weight sets from criteria.md. Ideas that stay near the top in every set are robust; ideas that win only under one set depend on that priority, so say which.
 3. **Combinations:** check if two or three compatible top ideas make a stronger package (one fixes the other's weakness). Score the package as one idea.
 
@@ -67,7 +72,7 @@ Use the criteria, 1-5 scales and default weights in [references/criteria.md](ref
 5. **Parking lot:** 2-5 promising ideas not chosen now, and what would bring them back.
 6. **Rejected:** from the hard filter, with reasons.
 
-Output format: [references/output-template.md](references/output-template.md). In deep mode, offer to save the report as a file if the environment can write files.
+Output format: [references/output-template.md](references/output-template.md). A shortened real answer: [references/example.md](references/example.md). In deep mode, offer to save the report as a file if the environment can write files.
 
 ## Pitfalls
 
@@ -82,6 +87,7 @@ Output format: [references/output-template.md](references/output-template.md). I
 - [ ] Mode stated; context and baseline known or labeled as assumptions
 - [ ] Ideas normalized, deduplicated, with IDs
 - [ ] Hard filter applied, rejected ideas listed with reasons
+- [ ] Triage done if more than 12 ideas; scores use the whole scale, every 5 and 1 justified
 - [ ] All remaining ideas scored; weights stated; estimates labeled
 - [ ] Sensitivity check done
 - [ ] Top 3-5 with rationale, weakness, riskiest assumption and cheapest test
