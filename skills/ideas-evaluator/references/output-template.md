@@ -54,4 +54,4 @@ Robust: I-02, I-11. Depends on priorities: I-07 (wins only if cost matters most)
 ...
 ```
 
-Deep mode adds a **Pugh matrix** section after Scores and a **Pre-mortem** section after Recommendation.
+Deep mode adds a **Pugh matrix** section after Scores, a **Heuristic check** list (heuristic, step, severity) under each usability check, and a **Pre-mortem** section after Recommendation.

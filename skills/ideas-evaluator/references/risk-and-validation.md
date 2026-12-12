@@ -45,35 +45,6 @@ For top ideas that change a flow or a screen. Walk through the idea step by step
 
 Every "no" is a usability risk: note the step and the reason, then fix the idea or add it to the riskiest assumptions. It checks the logic of the flow, not the visual design.
 
-## Heuristic check (Nielsen's 10 usability heuristics)
-
-For top ideas that change a flow or a screen, check the idea against the heuristics that apply and note only real violations, each with the step it affects and severity (minor, major, blocker).
-
-| Heuristic | Question for the idea |
-|---|---|
-| Visibility of system status | Does the user always know what is happening and what was saved? |
-| Match with the real world | Does it use the user's words and order of things? |
-| User control and freedom | Can the user undo, go back or leave without losing work? |
-| Consistency and standards | Does it behave like the rest of the product and common conventions? |
-| Error prevention | Does it prevent the likely errors instead of reporting them? |
-| Recognition rather than recall | Is what the user needs visible, not remembered from another step? |
-| Flexibility and efficiency | Does it work for new users and offer shortcuts to frequent ones? |
-| Minimalist design | Does it show only what the decision at this step needs? |
-| Error recovery | Do errors say what happened and how to fix it? |
-| Help and documentation | If help is needed, is it at the point of need? |
-
-A blocker lowers the idea's ease or safety score; say which.
-
-## Pre-mortem (deep mode)
-
-For each of the top 3 ideas:
-
-1. Define failure in observable terms ("activation did not rise and support tickets doubled"). Then write one sentence in the past tense: "Six months after launch, <idea> failed: <failure>."
-2. List 5-8 reasons it failed, from different angles: users, the design itself, other flows, the team and timeline, technology, business. Each reason is a specific story ("new users took the template for sample data and deleted it"), not a category ("adoption risk"). Add one inversion: what would guarantee failure?
-3. Rate each reason by likelihood and impact (low, medium, high) and name its **early warning sign**. Force a ranking: not everything can be high.
-4. For the top 2-3 reasons, choose a mitigation: **prevent** (change the design so it cannot happen), **detect** (a guardrail metric or check that shows it early) or **respond** (a rollback or fallback ready in advance).
-5. Decide: **tripwires** (conditions that pause or roll back the launch, such as "conversion drops more than 3% for 3 days") and a verdict: go, go with changes, or hold until a named risk is reduced.
-
 ## Side effects check
 
 Before recommending, ask for each top idea:

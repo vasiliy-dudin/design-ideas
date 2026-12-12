@@ -78,6 +78,17 @@ Russian trigger cases:
 | L1 (push open rate fell, team sends more pushes) | ideas-ideator | $0.53 | Found the balancing loop and the one-month delay ("fixes that fail"); used a Po provocation; added 3 hybrids |
 | P1 (7 onboarding ideas, 6 weeks, deep with pre-mortem) | ideas-evaluator | $0.66 | Ties under 0.3, cut line from capacity, "would change the pick", pre-mortem with early warnings, prevent/detect, tripwires and a "go with changes" verdict |
 
+## Token check after batch loading and file split (2026-12-12)
+
+| Case | Turns before -> after | Cached input before -> after | Cost before -> after | Quality markers |
+|---|---|---|---|---|
+| T1 | 11 -> 9 | 355k -> 217k | $0.52 -> $0.49 | Same: 28 ideas, full Frame, contradictions, shortlist, handoff |
+| R1 (Russian) | 13 -> 10 | 440k -> 290k | $0.62 -> $0.56 | Same structure; 23 ideas (was 27, within 20-30) |
+| T5 | 7 -> 6 | 150k -> 150k | $0.43 -> $0.43 | Triage, sensitivity, tests; now also "would change the pick" |
+| P1 (deep) | 6 -> 7 | 150k -> 150k | $0.66 -> $0.60 | Pugh, walkthrough, pre-mortem with tripwires; heuristics folded into the walkthrough, so the template now asks for a separate heuristic list |
+
+example.md is no longer read by default; input-reading.md is read only for screenshots, Figma, code or research; deep-mode.md only in deep mode.
+
 ## Overlap with other installed skills
 
 If `thinking-triz` or `ai-agent-skills` are installed, T1-T6 should still pick this plugin's skills, because their descriptions name product and UX problems explicitly. Note any case where another skill wins.

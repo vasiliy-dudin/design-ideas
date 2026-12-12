@@ -42,7 +42,8 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | triz-advanced.md | Function analysis and trimming, trends of evolution, su-field and standard solutions (condensed), condensed ARIZ |
 | triz-fantasy.md | Smart little people, fantasy techniques, focal objects |
 | triz-glossary.md | English and Russian names of all TRIZ terms |
-| example.md | A shortened real quick-mode answer |
+| input-reading.md | Screen scan for screenshots and Figma, notes for code, synthesis of research data |
+| example.md | A shortened real quick-mode answer (read only when the user asks for a sample) |
 | morphological-analysis.md | Morphological box, consistency check, ready parameter sets for layouts and components |
 | other-methods.md | Jobs-to-be-done gaps, SCAMPER, analogies and pattern transfer, reverse brainstorming, assumption reversal, constraint shift, quantity sprint, perspectives with edge cases and design to the persona, behavior levers, provocation and concept fan |
 

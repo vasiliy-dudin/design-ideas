@@ -24,17 +24,26 @@ Reply in the user's language. Name TRIZ terms in both English and Russian ("Sepa
 
 State the mode in the first line of the answer and how to switch ("say 'deep' for a step-by-step session").
 
+## Loading files
+
+Read reference files in batches, several files in one parallel step, not one per turn:
+
+1. **At the start:** [references/problem-framing.md](references/problem-framing.md), [references/method-selector.md](references/method-selector.md) and [references/output-template.md](references/output-template.md). Add [references/input-reading.md](references/input-reading.md) when the input includes screenshots, Figma, code or research data.
+2. **After choosing methods:** the files of all chosen methods at once. In triz-matrix.md read only the rows you need; in the principle files only the principles you will use, when the environment can search inside files.
+
+Read only what the chosen methods need. [references/example.md](references/example.md) is a shortened real answer: read it only when the user asks for a sample.
+
 ## Step 1: Gather the input
 
-Read everything the user gave before asking anything. Details per input type are in [references/problem-framing.md](references/problem-framing.md).
+Read everything the user gave before asking anything. Details per input type are in [references/input-reading.md](references/input-reading.md).
 
 | Input | What to do |
 |---|---|
 | Text | Extract the problem, the user, constraints, what was tried |
-| Screenshots, mockups | Describe what is on screen, then run the screen scan from problem-framing.md |
+| Screenshots, mockups | Describe what is on screen, then run the screen scan from input-reading.md |
 | Figma | If a Figma tool is available, read the frame structure and a screenshot. Otherwise ask for a screenshot or export |
 | Code | Read the components, states and data behind the screen. They show hidden resources. Do not propose code changes |
-| Research (interviews, reviews, analytics) | Turn it into observations, pains and jobs as described in problem-framing.md |
+| Research (interviews, reviews, analytics) | Turn it into observations, pains and jobs as described in input-reading.md |
 
 Label every claim as **evidence** (seen in the input) or **assumption**. Never invent research findings.
 
@@ -67,7 +76,7 @@ List the chosen methods with one line each on why.
 
 ## Step 4: Generate
 
-Load each method's reference file before using it. In quick mode, read only the files of the methods you chose; in the principle files, read only the principles you will use when the environment can search inside files. Rules:
+Apply each method from its reference file, loaded as described in Loading files. Rules:
 
 - Apply the method's mechanics and name the source of each idea: `TRIZ #1 Segmentation`, `Separation in time`, `Morph A2-B3-C1`, `SCAMPER: Eliminate`, `Analogy: airline check-in`.
 - Contradiction matrix cells come only from [references/triz-matrix.md](references/triz-matrix.md). Never recall them from memory.
@@ -88,7 +97,7 @@ Load each method's reference file before using it. In quick mode, read only the 
 3. Hand off: offer to run the `ideas-evaluator` skill on the full list to filter, score and rank. If that skill is not available, say so and give the shortlist as the result.
 4. Deep mode: if the environment can write files, offer to save the report as `design-ideas/YYYY-MM-DD-<topic>.md`.
 
-Output format: [references/output-template.md](references/output-template.md). A shortened real answer: [references/example.md](references/example.md).
+Output format: [references/output-template.md](references/output-template.md).
 
 ## Pitfalls
 

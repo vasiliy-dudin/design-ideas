@@ -25,6 +25,10 @@ Reply in the user's language. Name TRIZ terms (ideality, contradiction, compromi
 
 State the mode in the first line and how to switch.
 
+## Loading files
+
+Read in one parallel step at the start: [references/criteria.md](references/criteria.md), [references/risk-and-validation.md](references/risk-and-validation.md) and [references/output-template.md](references/output-template.md). Add [references/deep-mode.md](references/deep-mode.md) in deep mode or when the user names a method from it (ICE, RICE, Kano, impact-effort, Pugh, heuristic evaluation, pre-mortem). [references/example.md](references/example.md) is a shortened real answer: read it only when the user asks for a sample.
+
 ## Step 0: Context
 
 The evaluation needs: the problem, the user, constraints, the success signal and the current solution (baseline). Take them from the ideas-ideator Frame if it exists. Otherwise extract them from the conversation or files; ask at most 2 questions in quick mode. Label anything inferred as an assumption.
@@ -60,10 +64,10 @@ Use the criteria, 1-5 scales, anchors and default weights in [references/criteri
 
 ## Step 4: Compare and stress-test
 
-1. **Pugh matrix** (deep mode or on request): compare the top 8 against the baseline, criterion by criterion: better (+), same (0), worse (-).
+1. **Pugh matrix** (deep mode or on request, deep-mode.md): compare the top 8 against the baseline, criterion by criterion: better (+), same (0), worse (-).
 2. **Sensitivity:** re-rank with alternative weight sets from criteria.md. Ideas that stay near the top in every set are robust; ideas that win only under one set depend on that priority, so say which.
 3. **Combinations:** check if two or three compatible top ideas make a stronger package (one fixes the other's weakness). Score the package as one idea.
-4. **Usability check:** for top ideas that change a flow or a screen, run the concept walkthrough; in deep mode also the heuristic check. Both are in [references/risk-and-validation.md](references/risk-and-validation.md). Adjust scores if they find a blocker.
+4. **Usability check:** for top ideas that change a flow or a screen, run the concept walkthrough (risk-and-validation.md); in deep mode also the heuristic check (deep-mode.md). Adjust scores if they find a blocker.
 
 ## Step 5: Recommend
 
@@ -72,11 +76,11 @@ Use the criteria, 1-5 scales, anchors and default weights in [references/criteri
    - If capacity is known (a team, a deadline), draw a **cut line**: what fits now and what is deliberately not done.
 2. **Portfolio:** label each top idea `quick win` (high value, low effort), `big bet` (high value, high effort or low confidence) or `foundation` (enables others).
 3. **Validation:** for each top idea, the riskiest assumption and the cheapest test that would show it is wrong. Use [references/risk-and-validation.md](references/risk-and-validation.md).
-4. **Deep mode:** pre-mortem for the top 3.
+4. **Deep mode:** pre-mortem for the top 3 (deep-mode.md).
 5. **Parking lot:** 2-5 promising ideas not chosen now, and what would bring them back.
 6. **Rejected:** from the hard filter, with reasons.
 
-Output format: [references/output-template.md](references/output-template.md). A shortened real answer: [references/example.md](references/example.md). In deep mode, offer to save the report as a file if the environment can write files.
+Output format: [references/output-template.md](references/output-template.md). In deep mode, offer to save the report as a file if the environment can write files.
 
 ## Pitfalls
 
