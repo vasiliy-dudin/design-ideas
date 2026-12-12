@@ -6,7 +6,7 @@ Shortened from a real run, with scores spread over the whole scale as the anchor
 
 ---
 
-**Mode:** Quick. Say "deep" to confirm weights, compare with the baseline and run a pre-mortem.
+**Mode:** Quick. **Priority:** balance.
 
 ## Context
 - **Problem:** new signups land in an empty workspace and leave before getting value.

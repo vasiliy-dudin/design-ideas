@@ -1,9 +1,9 @@
 ---
 name: ideas-ideator
-description: "Use when a product designer wants many solution ideas for a product or UX problem: a user pain, a business goal, a weak or long flow, a feature to invent, where to place elements or navigation, or which component or interaction pattern to use. Triggers: \"give me ideas\", \"how could we solve\", \"what features could we build\", \"where should this go\", \"накидай идей\", \"как решить эту проблему\", \"какие фичи сделать\", \"куда это поставить\". Input may be text, screenshots, Figma, code or research notes. Keywords: TRIZ, ТРИЗ, contradictions, morphological analysis, SCAMPER, ideation. Not for visual styling (colors, typography, spacing) or for choosing among existing ideas (ideas-evaluator)."
+description: "Use when a product designer wants many solution ideas for a product or UX problem: a user pain, a business goal, a weak or long flow, a feature to invent, where to place elements or navigation, or which component or interaction pattern to use. Triggers: \"give me ideas\", \"how could we solve\", \"help me solve this UX problem step by step\", \"users can't find X\", \"what features could we build\", \"where should this go\", \"накидай идей\", \"как решить эту проблему\", \"какие фичи сделать\", \"куда это поставить\". Input may be text, screenshots, Figma, code or research notes. Keywords: TRIZ, ТРИЗ, contradictions, morphological analysis, SCAMPER, ideation. Not for visual styling (colors, typography, spacing) or for choosing among existing ideas (ideas-evaluator)."
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
 ---
 
 # Ideas Ideator
@@ -14,7 +14,7 @@ Reply in the user's language. Name TRIZ terms in both English and Russian ("Sepa
 
 ## Modes
 
-| | Quick (default) | Deep |
+| | Quick | Deep |
 |---|---|---|
 | When | The problem is clear and the user wants results | The user asks for depth or step by step, or the problem is vague, disputed or bundles several problems |
 | Questions | At most 2, only if the answer blocks framing | Stop for confirmation after Frame and after method choice |
@@ -22,7 +22,23 @@ Reply in the user's language. Name TRIZ terms in both English and Russian ("Sepa
 | Ideas | 20-30 | 50 or more |
 | Ending | Shortlist and handoff | Shortlist, handoff, offer to save the report |
 
-State the mode in the first line of the answer and how to switch ("say 'deep' for a step-by-step session").
+State the chosen mode and focus in the first line of the answer.
+
+## Step 0: Setup questions
+
+Before reading files or generating, settle how to work.
+
+1. **Depth** (single choice): (a) Quick: 20-30 ideas in one answer; (b) Deep: step by step, the user confirms the Frame and the methods, 50+ ideas.
+2. **What kind of solutions** (multiple choice): (a) interface and flow changes; (b) new features; (c) solutions without new interface (defaults, automation, process, content); (d) any. Default: any.
+3. **Ending** (single choice): (a) ideas and a shortlist; (b) ideas, then evaluation of the best with ideas-evaluator. Default: (a).
+
+Default depth: quick, or deep when the problem is vague, disputed or bundles several problems.
+
+**How to ask.** Ask all open questions at once, before any other work, in one message. If the environment has a tool for multiple-choice questions (for example AskUserQuestion in Claude Code, a question or input tool in Claude or ChatGPT apps, request_user_input in Codex), use it: one question per item, the options below, single or multiple choice as marked. Otherwise write each question with lettered options and say the user can answer in one line ("1b, 2ac"). Add no other text to the message.
+
+**Ask only what is unclear.** Skip a question when the request or the conversation already answers it: words like "quick", "briefly", "a few ideas", "deep", "step by step", "thoroughly", "only UI", "evaluate them too", "no questions". If every question is answered, skip the step. If no one can answer (an automated or non-interactive run), use the defaults and say so in the first line.
+
+The focus answer narrows generation: keep at least a few ideas outside the chosen kinds only when they clearly beat the chosen ones, and mark them.
 
 ## Loading files
 
@@ -94,7 +110,7 @@ Apply each method from its reference file, loaded as described in Loading files.
 
 1. Group ideas into 4-7 **directions** (clusters with a name).
 2. Shortlist 5-8 candidates, each with one line tying it to the Frame (which contradiction or root cause it removes).
-3. Hand off: offer to run the `ideas-evaluator` skill on the full list to filter, score and rank. If that skill is not available, say so and give the shortlist as the result.
+3. Hand off: if the user chose evaluation in Step 0, run the `ideas-evaluator` skill on the full list now, reusing the Frame and the chosen depth. Otherwise offer it in one line. If that skill is not available, say so and give the shortlist as the result.
 4. Deep mode: if the environment can write files, offer to save the report as `design-ideas/YYYY-MM-DD-<topic>.md`.
 
 Output format: [references/output-template.md](references/output-template.md).
@@ -109,7 +125,7 @@ Output format: [references/output-template.md](references/output-template.md).
 
 ## Checklist
 
-- [ ] Mode stated
+- [ ] Setup questions asked only where the request left them open; mode and focus stated
 - [ ] All provided input read; evidence and assumptions labeled
 - [ ] Frame complete, with IFR and at least one contradiction where one exists
 - [ ] Methods from at least two of the three kinds, each with a reason

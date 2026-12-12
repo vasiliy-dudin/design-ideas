@@ -3,7 +3,7 @@
 Write it in the user's language. Keep tables compact; reasons go to the top ideas.
 
 ```markdown
-**Mode:** Quick (say "deep" for confirmed weights, Pugh comparison and pre-mortem)
+**Mode:** Quick. **Priority:** balance
 
 ## Context
 - **Problem:** ... | **Success signal:** ... | **Baseline:** current design ...

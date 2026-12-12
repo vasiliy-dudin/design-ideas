@@ -3,7 +3,7 @@
 Use this structure. Write it in the user's language. Keep idea rows short: details go into evaluation later.
 
 ```markdown
-**Mode:** Quick (say "deep" for a step-by-step session)
+**Mode:** Quick. **Focus:** any solutions
 
 ## Frame
 - **Problem:** ...

@@ -6,7 +6,7 @@ Shortened from a real run: 2 of 6 directions shown, 30 ideas in the full answer.
 
 ---
 
-**Mode:** Quick. Say "deep" for a step-by-step session.
+**Mode:** Quick. **Focus:** any solutions.
 
 ## Frame
 - **Problem:** Mobile web shoppers must fill 9 fields at the address step; 38% leave there.

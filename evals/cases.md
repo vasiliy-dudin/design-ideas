@@ -89,6 +89,17 @@ Russian trigger cases:
 
 example.md is no longer read by default; input-reading.md is read only for screenshots, Figma, code or research; deep-mode.md only in deep mode.
 
+## Setup questions (2026-12-12)
+
+| Case | Expected | Result |
+|---|---|---|
+| Q1: checkout ideas, no preferences, headless | Defaults when no one can answer | Quick, any solutions, stated in the first line |
+| Q2: "Накидай быстро идей, любых, только идеи без оценки" | No questions | No questions; mode and focus taken from the request |
+| Q3: 5 onboarding ideas, "which first?" | Ask depth and priority | Asked depth, priority and 2 context questions with lettered options, one-line answer format |
+| Q4: "Let's go deep, step by step: users can't find export" | Skip depth, ask the rest | First run: skill did not trigger (answered with a plan). After adding "step by step" and "users can't find X" triggers: triggered, skipped depth, asked focus and ending |
+
+Headless runs cannot show the interactive picker; in Claude Code and apps with a question tool the same questions should appear as options.
+
 ## Overlap with other installed skills
 
 If `thinking-triz` or `ai-agent-skills` are installed, T1-T6 should still pick this plugin's skills, because their descriptions name product and UX problems explicitly. Note any case where another skill wins.
