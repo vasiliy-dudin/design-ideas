@@ -11,7 +11,7 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | C. Layout, placement and navigation | Morphological box (placement or navigation parameters), Separation in space and condition, 40 principles (#1, #3, #7, #17) | Analogies from physical spaces, Smart little people |
 | D. Component and pattern choice | Morphological box (component parameters), Separation by condition, Contradiction matrix | Pattern transfer from other products, Assumption reversal |
 | E. User vs business conflict | Technical and physical contradictions, Separation principles, Contradiction matrix, Resource analysis | Perspectives, Assumption reversal |
-| F. Metric and growth | Cause chain on the metric, Behavior levers, IFR, Trends of evolution, Analogies from other industries | Reverse brainstorming, Constraint shift |
+| F. Metric and growth | Cause chain and feedback loops on the metric, Behavior levers, IFR, Trends of evolution, Analogies from other industries | Reverse brainstorming, Constraint shift |
 
 ## By situation
 
@@ -22,7 +22,8 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | The design keeps growing more complex | IFR, Trimming, Function analysis | triz-core.md, triz-advanced.md |
 | "We need a new element to do X" | Resource analysis before adding anything | triz-core.md |
 | Many small decisions combine into one design | Morphological box | morphological-analysis.md |
-| Ideas are incremental, the team is stuck | Fantasy techniques, Smart little people, Reverse brainstorming, Assumption reversal | triz-fantasy.md, other-methods.md |
+| Ideas are incremental, the team is stuck | Provocation and concept fan, Fantasy techniques, Smart little people, Reverse brainstorming, Assumption reversal | triz-fantasy.md, other-methods.md |
+| Earlier fixes worked, then the metric drifted back | Feedback loops and delays | problem-framing.md |
 | An existing solution needs variants | SCAMPER | other-methods.md |
 | Need a view of what comes next for the product | System operator, Trends of evolution | triz-core.md, triz-advanced.md |
 | Someone already solved a similar problem elsewhere | Analogies and pattern transfer | other-methods.md |
@@ -43,7 +44,7 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | triz-glossary.md | English and Russian names of all TRIZ terms |
 | example.md | A shortened real quick-mode answer |
 | morphological-analysis.md | Morphological box, consistency check, ready parameter sets for layouts and components |
-| other-methods.md | Jobs-to-be-done gaps, SCAMPER, analogies and pattern transfer, reverse brainstorming, assumption reversal, constraint shift, quantity sprint, perspectives with edge cases and design to the persona, behavior levers |
+| other-methods.md | Jobs-to-be-done gaps, SCAMPER, analogies and pattern transfer, reverse brainstorming, assumption reversal, constraint shift, quantity sprint, perspectives with edge cases and design to the persona, behavior levers, provocation and concept fan |
 
 ## Default sets
 

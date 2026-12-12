@@ -11,7 +11,9 @@
 | **Confidence** | Pure guess | Some indirect evidence or strong analogies | Direct evidence from research, data or tests | 10% |
 | **Safety** (inverse of risk) | High risk to usability, trust, brand, legal or tech | Manageable risks | Low risk, easy to roll back | 10% |
 
-Weighted score = sum of (score x weight). Report it on a 1-5 scale with one decimal.
+Weighted score = sum of (score x weight). Report it on a 1-5 scale with one decimal. Set the weights before scoring and do not change them after seeing the totals.
+
+**Ties.** A gap under 0.3 is a tie: the scores are estimates. Break ties by, in order: what unblocks other ideas (dependencies), reversibility (two-way door first), then the sensitivity check.
 
 ### Anchors
 
@@ -59,6 +61,7 @@ An idea that adds benefits without adding elements, or removes elements without 
 ### ICE and RICE
 - **ICE** = Impact x Confidence x Ease, each 1-10. Fast; good for many small ideas.
 - **RICE** = Reach x Impact x Confidence / Effort. Use only when reach can be estimated from data (users per period affected). Impact: 3 massive, 2 high, 1 medium, 0.5 low, 0.25 minimal. Confidence: 100%, 80%, 50%.
+- **Estimating reach without exact data (Fermi):** write it as a product of factors you can estimate, for example "monthly visits to the screen x share who hit the problem x share the idea reaches". Give each factor a low and a high value with a basis, multiply for the range, and report the range rounded to one significant figure. Mark it as an estimate and name the factor that moves it most.
 
 ### Kano classification
 Classify each top idea by expected user reaction:

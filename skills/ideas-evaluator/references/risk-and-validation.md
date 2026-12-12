@@ -68,10 +68,11 @@ A blocker lowers the idea's ease or safety score; say which.
 
 For each of the top 3 ideas:
 
-1. Imagine it shipped and failed six months later.
-2. List 5-8 reasons it failed: users ignored it, it confused new users, it broke another flow, support load rose, the metric moved but revenue fell, it was slower to build than expected.
-3. Rate each reason by likelihood and impact (low, medium, high).
-4. For the top 2-3 reasons, write a mitigation: a design change, a test before launch, a guardrail metric, a rollback plan.
+1. Define failure in observable terms ("activation did not rise and support tickets doubled"). Then write one sentence in the past tense: "Six months after launch, <idea> failed: <failure>."
+2. List 5-8 reasons it failed, from different angles: users, the design itself, other flows, the team and timeline, technology, business. Each reason is a specific story ("new users took the template for sample data and deleted it"), not a category ("adoption risk"). Add one inversion: what would guarantee failure?
+3. Rate each reason by likelihood and impact (low, medium, high) and name its **early warning sign**. Force a ranking: not everything can be high.
+4. For the top 2-3 reasons, choose a mitigation: **prevent** (change the design so it cannot happen), **detect** (a guardrail metric or check that shows it early) or **respond** (a rollback or fallback ready in advance).
+5. Decide: **tripwires** (conditions that pause or roll back the launch, such as "conversion drops more than 3% for 3 days") and a verdict: go, go with changes, or hold until a named risk is reduced.
 
 ## Side effects check
 
@@ -79,4 +80,5 @@ Before recommending, ask for each top idea:
 - Who else is affected: other user roles, support, sales, operations?
 - Which metric could get worse (guardrail)?
 - Does it change behavior in other flows (habits, expectations)?
+- Will it trigger a balancing loop later (more prompts -> more opt-outs, more discounts -> waiting for discounts), and after what delay?
 - Does it add long-term cost: maintenance, content to keep updated, edge cases?

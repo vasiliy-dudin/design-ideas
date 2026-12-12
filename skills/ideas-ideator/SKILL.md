@@ -79,6 +79,7 @@ Load each method's reference file before using it. In quick mode, read only the 
 - Do not generate deceptive or manipulative patterns: fake urgency, hidden costs, forced continuity, confirmshaming, pre-checked consent. "No criticism" is about feasibility, not ethics.
 - If an idea only trades one quality for another, keep it but mark it `compromise`.
 - Merge near-duplicates. Check that the ideas spread across different directions, not ten variants of one.
+- **Connect:** after the methods, combine 2-3 pairs of compatible ideas into hybrids ("I-04 + I-11"), where one idea covers the other's gap. Source tag: `Hybrid`.
 
 ## Step 5: Shortlist and hand off
 

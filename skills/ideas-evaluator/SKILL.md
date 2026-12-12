@@ -67,7 +67,9 @@ Use the criteria, 1-5 scales, anchors and default weights in [references/criteri
 
 ## Step 5: Recommend
 
-1. **Top 3-5** with: why it wins (tied to the problem and success signal), its main weakness, what it needs, and whether it is a one-way or two-way door.
+1. **Top 3-5** with: why it wins (tied to the problem and success signal), its main weakness, what it needs, whether it is a one-way or two-way door, and what would change the pick.
+   - Treat close scores as ties and break them as criteria.md says. If one idea depends on another, rank the one it needs first.
+   - If capacity is known (a team, a deadline), draw a **cut line**: what fits now and what is deliberately not done.
 2. **Portfolio:** label each top idea `quick win` (high value, low effort), `big bet` (high value, high effort or low confidence) or `foundation` (enables others).
 3. **Validation:** for each top idea, the riskiest assumption and the cheapest test that would show it is wrong. Use [references/risk-and-validation.md](references/risk-and-validation.md).
 4. **Deep mode:** pre-mortem for the top 3.
@@ -83,6 +85,7 @@ Output format: [references/output-template.md](references/output-template.md). A
 - Treating high confidence as high value. A safe, small idea can lose to a risky one that removes the root cause.
 - Ignoring the baseline. An idea is only good if it beats what exists.
 - Ranking without the user's priorities in deep mode.
+- False precision: 3.8 vs 3.6 is a tie, not a winner.
 
 ## Checklist
 

@@ -71,6 +71,13 @@ Russian trigger cases:
 | B1 (12% of new users invite a teammate) | ideas-ideator | $0.55 | Chose behavior levers; causes split into prompt, motivation, ability; ideas tagged "Behavior levers: Prompt" |
 | E1 (4 checkout ideas, deep) | ideas-evaluator | $0.61 | Ran concept walkthrough and heuristic check with minor/major/blocker; one-way vs two-way door for each top idea |
 
+## Run after adding methods from ai-agent-skills (2026-12-12)
+
+| Case | Skill invoked | Cost | Notes |
+|---|---|---|---|
+| L1 (push open rate fell, team sends more pushes) | ideas-ideator | $0.53 | Found the balancing loop and the one-month delay ("fixes that fail"); used a Po provocation; added 3 hybrids |
+| P1 (7 onboarding ideas, 6 weeks, deep with pre-mortem) | ideas-evaluator | $0.66 | Ties under 0.3, cut line from capacity, "would change the pick", pre-mortem with early warnings, prevent/detect, tripwires and a "go with changes" verdict |
+
 ## Overlap with other installed skills
 
 If `thinking-triz` or `ai-agent-skills` are installed, T1-T6 should still pick this plugin's skills, because their descriptions name product and UX problems explicitly. Note any case where another skill wins.

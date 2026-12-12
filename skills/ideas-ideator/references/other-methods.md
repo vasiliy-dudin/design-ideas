@@ -90,3 +90,16 @@ A behavior happens when **motivation**, **ability** and a **prompt** meet at the
 | Prompt | Is there a cue at the moment the user is able and motivated? | Prompt at the natural moment in the flow, tie the action to an existing habit, remind at the right time and channel |
 
 Behavioral nudges that fit here: defaults, commitment in small steps, endowed progress, framing of gains and losses, social proof. Use them only to help users do what they already want; false urgency, fake scarcity, hidden costs and shaming are deceptive patterns and are excluded.
+
+## 10. Provocation and concept fan (lateral thinking, Edward de Bono)
+
+Use when ideas stay close to the current design.
+
+1. **Provocation (Po).** State one deliberately impossible or absurd claim about the problem: "Po: checkout has no form", "Po: the user pays before choosing", "Po: the settings page does not exist". Ways to make one: reverse a given, exaggerate a value to the extreme, remove a must-have, or wish for the ideal.
+2. **Movement.** Do not judge the Po. Ask what useful idea it suggests: "no form -> the address must come from somewhere else".
+3. **Principle.** Extract a rule that works in the real world: "reuse data the user has already given anywhere".
+4. **Concept fan.** From the principle, fan out on three levels: **directions** (broad approaches), **concepts** (general methods under each direction), **ideas** (concrete changes to this product). If the ideas feel thin, step one level up and fan again.
+
+Never present a Po as an idea; the idea is what the fan produces. Source tag: `Po: <provocation>`.
+
+**Random entry** (alternative to Po): take a random word or object, list its properties, and bridge each one to the problem through an analogy and a mechanism.

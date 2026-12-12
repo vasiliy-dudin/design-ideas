@@ -58,10 +58,23 @@ Add the emotional side (how they want to feel) and the social side (how they wan
 Use a **cause chain** (TRIZ cause-effect chain analysis, close to 5 Whys but branching):
 
 1. Start from the target problem: "Users abandon the checkout form".
-2. Ask "why?" and write each direct cause. A cause can have several children.
+2. Ask "why?" and write each direct cause. Each "why" answers the previous cause, not the original problem. A cause can have several children. Mark each link `fact` (seen in data, research or the product) or `assumption`.
 3. Mark links as **AND** (all causes needed) or **OR** (any one is enough).
 4. Stop at causes outside the project's control or at physical, legal or business limits.
 5. Pick 1-3 **key causes**: the ones where breaking the chain is cheapest or kills the most branches. Breaking one cause under an AND link is enough; under an OR link, every branch must be broken.
+
+Check the chain before using it:
+- **Reverse test:** read it from the bottom up with "therefore". Each step must follow from the one below.
+- **Stop test:** if a branch ends at "user error", "users don't read" or "not enough time", ask why once more. These name a missing safeguard in the design, not a cause.
+
+If causes spread widely, group them first (a fishbone view): user (knowledge, motivation, context of use), interface (visibility, wording, layout), flow (steps, order, dead ends), content and data, system (speed, errors, integrations), business rules (pricing, policies). Chain the top two or three groups.
+
+**Feedback loops (metric and growth problems).** Look for loops around the target metric:
+- **Reinforcing:** growth feeds growth, or decline feeds decline (more teammates -> more value -> more invites).
+- **Balancing:** a push creates its own brake (more notifications -> more opt-outs -> smaller reach).
+- **Delay:** the time between a change and its effect. A long delay hides the result and tempts teams to push harder.
+
+Write each loop as "A -> B -> C -> A (reinforcing or balancing)". Ideas that strengthen a reinforcing loop or remove the cause of a balancing one beat ideas that only push the metric harder.
 
 Write the chain as an indented list.
 
@@ -71,7 +84,7 @@ Write the chain as an indented list.
 |---|---|---|
 | What works and must survive | Business rules, legal, platform, tech limits, brand | Everything else |
 
-Challenge each "cannot change" once: is it a real limit or a habit? Mark habits as open.
+Challenge each "cannot change" once and name its basis: a law, a platform rule, a contract, a measured technical limit, or a documented need of users. If the only basis is habit, "how it has always been" or "competitors do it", it is an assumption: move it to open.
 
 ## 6. Success signal
 
