@@ -30,20 +30,15 @@ In Claude Code in the terminal:
 
 ### Codex
 
-The Codex app installs plugins from its **Plugins** page, but adding a marketplace from GitHub is done once in the terminal:
-
-```bash
-codex plugin marketplace add vasiliy-dudin/design-ideas
-```
-
-Then open **Plugins** in the Codex app (or `/plugins` in the CLI), find **design-ideas** and install it. Start a new session afterwards.
+1. Download the plugin archive: [design-ideas-main.zip](https://github.com/vasiliy-dudin/design-ideas/archive/refs/heads/main.zip).
+2. Open **Plugins** in the Codex app and select **Upload plugin archive**.
+3. Choose the downloaded ZIP. Start a new session afterwards.
 
 ### ChatGPT
 
-ChatGPT does not install from a repository link; it takes each skill as a ZIP file.
-
-1. Download the repository and run `node scripts/build-chatgpt-zips.mjs` (Node.js 22.2+). It creates two ZIP files in `dist/`.
-2. In ChatGPT, open **Skills**, select **Add**, then **Upload from your computer**, and upload each ZIP.
+1. Download the plugin archive: [design-ideas-main.zip](https://github.com/vasiliy-dudin/design-ideas/archive/refs/heads/main.zip).
+2. In ChatGPT, open **Plugins** and select **Upload plugin archive**.
+3. Choose the downloaded ZIP.
 
 Skills are available only on some ChatGPT plans ([details](https://help.openai.com/en/articles/20001066)).
 
