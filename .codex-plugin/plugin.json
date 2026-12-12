@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "description": "Generate many solution ideas for product and UX problems (features, flows, element placement, component choice) with TRIZ, morphological analysis and other methods, then evaluate and pick the best.",
   "author": {
-    "name": "OWNER"
+    "name": "vasiliy-dudin"
   },
-  "homepage": "https://github.com/OWNER/design-ideas",
-  "repository": "https://github.com/OWNER/design-ideas",
+  "homepage": "https://github.com/vasiliy-dudin/design-ideas",
+  "repository": "https://github.com/vasiliy-dudin/design-ideas",
   "license": "MIT",
   "keywords": [
     "product-design",
@@ -23,7 +23,7 @@
     "displayName": "Design Ideas",
     "shortDescription": "Find and choose product design solutions",
     "longDescription": "Two skills for product designers. ideas-ideator frames a user or business problem from text, screenshots, Figma, code or research, then generates many ideas with TRIZ, morphological analysis and other methods. ideas-evaluator filters, scores and ranks ideas and proposes cheap ways to validate the winners.",
-    "developerName": "OWNER",
+    "developerName": "vasiliy-dudin",
     "category": "Productivity",
     "capabilities": [
       "Interactive",
@@ -34,6 +34,6 @@
       "Find feature ideas from these interview notes.",
       "Here are 20 ideas for the onboarding redesign. Pick the best ones."
     ],
-    "websiteURL": "https://github.com/OWNER/design-ideas"
+    "websiteURL": "https://github.com/vasiliy-dudin/design-ideas"
   }
 }

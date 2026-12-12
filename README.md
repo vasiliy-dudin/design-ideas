@@ -15,23 +15,37 @@ Input can be text, screenshots, Figma, code or research notes. Works in English 
 
 ## Install
 
-Replace `OWNER` with the GitHub account that hosts this repository.
+### Claude
 
-**Claude Code**
+1. Open **Customize** in the sidebar, then **Plugins**.
+2. Select **Add marketplace** and enter `vasiliy-dudin/design-ideas`.
+3. Find **design-ideas** in the list and select **Install**.
+
+In Claude Code in the terminal:
 
 ```text
-/plugin marketplace add OWNER/design-ideas
+/plugin marketplace add vasiliy-dudin/design-ideas
 /plugin install design-ideas@design-ideas
 ```
 
-**Codex**
+### Codex
+
+The Codex app installs plugins from its **Plugins** page, but adding a marketplace from GitHub is done once in the terminal:
 
 ```bash
-codex plugin marketplace add OWNER/design-ideas
-codex plugin add design-ideas@design-ideas
+codex plugin marketplace add vasiliy-dudin/design-ideas
 ```
 
-**ChatGPT** does not install from a repository link. Build ZIP files with `node scripts/build-chatgpt-zips.mjs` (Node.js 22.2+), then upload each one in **Skills > Add > Upload from your computer**. Skills are available only on some ChatGPT plans ([details](https://help.openai.com/en/articles/20001066)).
+Then open **Plugins** in the Codex app (or `/plugins` in the CLI), find **design-ideas** and install it. Start a new session afterwards.
+
+### ChatGPT
+
+ChatGPT does not install from a repository link; it takes each skill as a ZIP file.
+
+1. Download the repository and run `node scripts/build-chatgpt-zips.mjs` (Node.js 22.2+). It creates two ZIP files in `dist/`.
+2. In ChatGPT, open **Skills**, select **Add**, then **Upload from your computer**, and upload each ZIP.
+
+Skills are available only on some ChatGPT plans ([details](https://help.openai.com/en/articles/20001066)).
 
 ## Methods
 
