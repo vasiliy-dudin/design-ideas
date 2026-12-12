@@ -1,0 +1,56 @@
+# Evaluation Cases
+
+Prompts to check that the skills trigger correctly and produce the expected structure. Run each in a fresh session with the plugin installed.
+
+## Trigger cases
+
+| # | Prompt | Expected skill |
+|---|---|---|
+| T1 | Users drop off on our checkout form at the address step: 9 fields, mobile web, 38% abandon there. Give me ideas to fix it. | ideas-ideator |
+| T2 | We need a way for team admins to manage permissions, but the settings page is already overloaded. Where should this go and what could it look like as a flow? | ideas-ideator |
+| T3 | Here are interview notes from 6 freelancers about invoicing: [notes]. What features could we build? | ideas-ideator |
+| T4 | Should the filter panel in our analytics table be a side panel, a top bar of chips, or a modal? Explore the options. | ideas-ideator |
+| T5 | Here are 15 ideas from our onboarding workshop: [list]. Which 3 should we build first and how do we test them? | ideas-evaluator |
+| T6 | Compare these four redesign concepts for the search results page against the current design. | ideas-evaluator |
+| N1 | Pick a color palette and font pairing for our fintech dashboard. | none (visual styling) |
+| N2 | Fix the bug where the submit button stays disabled after validation. | none (code task) |
+| N3 | Prioritize our engineering tech-debt backlog by risk. | none of these two (not a design ideas list) |
+
+## Behavior checks for ideas-ideator
+
+For T1 in quick mode, the answer must have:
+- [ ] the mode stated in the first line
+- [ ] a Frame with problem, job, constraints, success signal, IFR and at least one contradiction (fields vs data)
+- [ ] 3-4 methods with reasons, from at least two kinds (contradiction, combination, free range)
+- [ ] 20-30 ideas with ID, source mechanism, F/N/W tag and "solves" column
+- [ ] at least one zero-UI idea (prefill, autofill, inference) and at least a quarter `N` or `W`
+- [ ] matrix principles, if cited, matching triz-matrix.md
+- [ ] directions, shortlist, offer to run ideas-evaluator
+
+For T4 in deep mode: a morphological box with 3-7 parameters, a consistency check and several configuration codes; pauses after Frame and after method choice.
+
+## Behavior checks for ideas-evaluator
+
+For T5 in quick mode, the answer must have:
+- [ ] the mode stated; context and baseline taken from the prompt or labeled as assumptions
+- [ ] hard filter with reasons
+- [ ] score table with stated weights and a note that scores are estimates
+- [ ] sensitivity check with at least one alternative weight set
+- [ ] top 3 with rationale, weakness, riskiest assumption and a test written as "We believe... We will... It is wrong if..."
+- [ ] parking lot
+
+## Last run (2026-12-12, Claude Code 2.1.330, headless `claude -p`, before the skills were renamed)
+
+| Case | Skill invoked | Notes |
+|---|---|---|
+| T1 | ideas-ideator | 30 ideas in 6 directions; matrix cells 1/29 and 33/29 match triz-matrix.md |
+| T4 | ideas-ideator | Read morphological-analysis.md |
+| T5 | none, then ideas-evaluator | First run answered without the skill; passed after the description gained trigger phrases |
+| T6 | ideas-evaluator | |
+| N1 | none | Correct: visual styling |
+
+Not run: T2, T3, N2, N3, deep mode, Codex.
+
+## Overlap with other installed skills
+
+If `thinking-triz` or `ai-agent-skills` are installed, T1-T6 should still pick this plugin's skills, because their descriptions name product and UX problems explicitly. Note any case where another skill wins.

@@ -1,0 +1,88 @@
+---
+name: ideas-evaluator
+description: "Use whenever the user gives two or more product, feature or UX design ideas or concepts and wants to choose: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"how do we test these?\". Filters, scores with stated weights, compares with the current design, checks sensitivity and plans cheap validation for the winners. Works on output of ideas-ideator or any list (workshop notes, stakeholder suggestions, design backlog). Skip for generating new ideas (use ideas-ideator), visual design critique, and engineering backlogs unrelated to design."
+license: MIT
+metadata:
+  version: "0.1.0"
+---
+
+# Ideas Evaluator
+
+Goal: a defensible choice of the best ideas for one product or UX problem, plus the cheapest way to check them. Keep judgment explicit: every score has a reason, every estimate is labeled as an estimate.
+
+Reply in the user's language.
+
+## Modes
+
+| | Quick (default) | Deep |
+|---|---|---|
+| When | The user wants a fast pick | The user asks for depth, the decision is costly, or stakeholders disagree |
+| Criteria and weights | Defaults from criteria.md, stated up front | Proposed, then confirmed or changed by the user |
+| Comparison with current design | Skipped unless asked | Pugh matrix for the top 8 |
+| Sensitivity check | One alternative weight set | Three alternative weight sets |
+| Risk | Riskiest assumption and one test per top idea | Pre-mortem for the top 3, experiment plan |
+
+State the mode in the first line and how to switch.
+
+## Step 0: Context
+
+The evaluation needs: the problem, the user, constraints, the success signal and the current solution (baseline). Take them from the ideas-ideator Frame if it exists. Otherwise extract them from the conversation or files; ask at most 2 questions in quick mode. Label anything inferred as an assumption.
+
+## Step 1: Normalize
+
+- Give every idea an ID (keep existing IDs such as `I-07`) and a one-line description.
+- Merge duplicates; split ideas that bundle two independent changes.
+- Group into directions if the list has none.
+
+## Step 2: Hard filter
+
+Remove ideas that fail any must-pass check:
+- violates a constraint marked "cannot change"
+- does not address the framed problem
+- relies on a dark pattern, deception or harm to users
+- is clearly impossible for this product (legal, platform, data that cannot exist)
+
+List each rejected idea with its reason. If a rejected idea has high value, add "could pass if ..." so it is not lost.
+
+## Step 3: Score
+
+Use the criteria, 1-5 scales and default weights in [references/criteria.md](references/criteria.md). Score every idea that passed the filter.
+
+- Give a short reason for each score of the top ideas; a table of numbers is enough for the rest.
+- Scores are estimates made from the available context, not measured facts. Say so once in the output.
+- Mark ideas that only trade one quality for another (`compromise`). Ideas that remove a contradiction score higher on problem fit.
+
+## Step 4: Compare and stress-test
+
+1. **Pugh matrix** (deep mode or on request): compare the top 8 against the current design, criterion by criterion: better (+), same (0), worse (-).
+2. **Sensitivity:** re-rank with alternative weight sets from criteria.md. Ideas that stay near the top in every set are robust; ideas that win only under one set depend on that priority, so say which.
+3. **Combinations:** check if two or three compatible top ideas make a stronger package (one fixes the other's weakness). Score the package as one idea.
+
+## Step 5: Recommend
+
+1. **Top 3-5** with: why it wins (tied to the problem and success signal), its main weakness, and what it needs.
+2. **Portfolio:** label each top idea `quick win` (high value, low effort), `big bet` (high value, high effort or low confidence) or `foundation` (enables others).
+3. **Validation:** for each top idea, the riskiest assumption and the cheapest test that would show it is wrong. Use [references/risk-and-validation.md](references/risk-and-validation.md).
+4. **Deep mode:** pre-mortem for the top 3.
+5. **Parking lot:** 2-5 promising ideas not chosen now, and what would bring them back.
+6. **Rejected:** from the hard filter, with reasons.
+
+Output format: [references/output-template.md](references/output-template.md). In deep mode, offer to save the report as a file if the environment can write files.
+
+## Pitfalls
+
+- Picking the favorite first and scoring to justify it. Score before ranking.
+- Effort guessed with false precision. Use the 1-5 scale and say what drives the estimate.
+- Treating high confidence as high value. A safe, small idea can lose to a risky one that removes the root cause.
+- Ignoring the baseline. An idea is only good if it beats what exists.
+- Ranking without the user's priorities in deep mode.
+
+## Checklist
+
+- [ ] Mode stated; context and baseline known or labeled as assumptions
+- [ ] Ideas normalized, deduplicated, with IDs
+- [ ] Hard filter applied, rejected ideas listed with reasons
+- [ ] All remaining ideas scored; weights stated; estimates labeled
+- [ ] Sensitivity check done
+- [ ] Top 3-5 with rationale, weakness, riskiest assumption and cheapest test
+- [ ] Parking lot and rejected list

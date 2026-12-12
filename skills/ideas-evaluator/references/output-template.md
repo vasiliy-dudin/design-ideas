@@ -1,0 +1,47 @@
+# Output Template
+
+Write it in the user's language. Keep tables compact; reasons go to the top ideas.
+
+```markdown
+**Mode:** Quick (say "deep" for confirmed weights, Pugh comparison and pre-mortem)
+
+## Context
+- **Problem:** ... | **Success signal:** ... | **Baseline:** current design ...
+- **Constraints:** ...
+- **Assumptions made:** ...
+
+## Filtered out
+| ID | Idea | Reason | Could pass if |
+|---|---|---|---|
+| I-05 | ... | Violates "no account changes this quarter" | Scoped to guest users only |
+
+## Scores
+Weights: user value 25, business value 20, problem fit 20, ease 15, confidence 10, safety 10. Scores are estimates from the available context.
+
+| Rank | ID | Idea | User | Business | Fit | Ease | Conf. | Safety | Total |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | I-02 | ... | 5 | 4 | 5 | 3 | 3 | 4 | 4.2 |
+
+## Sensitivity
+| ID | Default | User first | Business first | Cheap and safe |
+|---|---|---|---|---|
+| I-02 | 1 | 1 | 2 | 3 |
+Robust: I-02, I-11. Depends on priorities: I-07 (wins only if cost matters most).
+
+## Recommendation
+### 1. I-02 <name> (quick win)
+- **Why:** ...
+- **Weakness:** ...
+- **Riskiest assumption:** ...
+- **Cheapest test:** We believe ... We will ... It is wrong if ...
+
+### 2. ...
+
+## Parking lot
+- I-14 <name>: strong value, blocked by ...; revisit when ...
+
+## Next step
+...
+```
+
+Deep mode adds a **Pugh matrix** section after Scores and a **Pre-mortem** section after Recommendation.

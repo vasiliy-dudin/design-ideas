@@ -1,0 +1,107 @@
+---
+name: ideas-ideator
+description: "Use when a product designer needs many solution ideas for a product or UX problem: a user pain, a business goal, a weak flow, a feature to invent, where to place elements on a screen, or which component or interaction pattern to use. Input can be text, screenshots, a Figma file, code or research notes. Frames the problem, then generates ideas with TRIZ, morphological analysis, SCAMPER, analogies and other methods. Skip for visual styling (colors, typography, spacing) and for ranking an existing list of ideas (use ideas-evaluator)."
+license: MIT
+metadata:
+  version: "0.1.0"
+---
+
+# Ideas Ideator
+
+Goal: a wide, traceable set of solution ideas for one product or UX problem. Keep three phases apart: **Frame**, **Generate**, **Shortlist**. Do not judge ideas while generating.
+
+Reply in the user's language. Name TRIZ terms in both English and Russian ("Separation in time / Разделение во времени"); when replying in Russian, lead with the Russian term. Names are in [references/triz-glossary.md](references/triz-glossary.md), the principle files and triz-matrix.md.
+
+## Modes
+
+| | Quick (default) | Deep |
+|---|---|---|
+| When | The problem is clear and the user wants results | The user asks for depth or step by step, or the problem is vague, disputed or bundles several problems |
+| Questions | At most 2, only if the answer blocks framing | Stop for confirmation after Frame and after method choice |
+| Methods | 3-4 | 5-8, run one at a time, show ideas after each |
+| Ideas | 20-30 | 50 or more |
+| Ending | Shortlist and handoff | Shortlist, handoff, offer to save the report |
+
+State the mode in the first line of the answer and how to switch ("say 'deep' for a step-by-step session").
+
+## Step 1: Gather the input
+
+Read everything the user gave before asking anything. Details per input type are in [references/problem-framing.md](references/problem-framing.md).
+
+| Input | What to do |
+|---|---|
+| Text | Extract the problem, the user, constraints, what was tried |
+| Screenshots, mockups | Describe what is on screen, then run the screen scan from problem-framing.md |
+| Figma | If a Figma tool is available, read the frame structure and a screenshot. Otherwise ask for a screenshot or export |
+| Code | Read the components, states and data behind the screen. They show hidden resources. Do not propose code changes |
+| Research (interviews, reviews, analytics) | Turn it into observations, pains and jobs as described in problem-framing.md |
+
+Label every claim as **evidence** (seen in the input) or **assumption**. Never invent research findings.
+
+## Step 2: Frame
+
+Follow [references/problem-framing.md](references/problem-framing.md). Produce one **Frame** block:
+
+- Problem statement
+- User and job to be done
+- Evidence vs assumptions
+- Constraints: must keep, cannot change, open
+- Success signal (behavior or metric)
+- Root causes (short cause chain)
+- Ideal Final Result (IFR)
+- 1-3 contradictions (technical and, where possible, physical)
+- 3-5 "How might we" questions
+- Problem type (A-F, used by the method selector)
+
+In deep mode, show the Frame and ask the user to correct it before going on.
+
+## Step 3: Choose methods
+
+Use [references/method-selector.md](references/method-selector.md). Cover three kinds of thinking:
+
+1. **Contradiction path** (TRIZ) whenever the Frame has a contradiction.
+2. **Structured combination** (morphological analysis) for placement, component, flow-configuration or feature-configuration problems.
+3. **Free range** (analogies, SCAMPER, provocations, fantasy techniques) to reach ideas the structured methods miss.
+
+List the chosen methods with one line each on why.
+
+## Step 4: Generate
+
+Load each method's reference file before using it. Rules:
+
+- Apply the method's mechanics and name the source of each idea: `TRIZ #1 Segmentation`, `Separation in time`, `Morph A2-B3-C1`, `SCAMPER: Eliminate`, `Analogy: airline check-in`.
+- Contradiction matrix cells come only from [references/triz-matrix.md](references/triz-matrix.md). Never recall them from memory.
+- Tag each idea: `F` (reuses something that exists), `N` (novel twist), `W` (wild, may be impractical). At least a quarter of ideas should be `N` or `W`.
+- Include **zero-UI ideas** that remove the problem without new interface: better defaults, automation, skipping or merging a step, using data the system already has. They come from the IFR and resource analysis.
+- Include ideas beyond the screen: content, process, pricing, support, notifications, offline touchpoints, when they solve the framed problem.
+- Ideas must fit this product and screen. Generic advice ("improve onboarding") is not an idea.
+- No criticism, scoring or feasibility debate yet. Park doubts for evaluation.
+- If an idea only trades one quality for another, keep it but mark it `compromise`.
+- Merge near-duplicates. Check that the ideas spread across different directions, not ten variants of one.
+
+## Step 5: Shortlist and hand off
+
+1. Group ideas into 4-7 **directions** (clusters with a name).
+2. Shortlist 5-8 candidates, each with one line tying it to the Frame (which contradiction or root cause it removes).
+3. Hand off: offer to run the `ideas-evaluator` skill on the full list to filter, score and rank. If that skill is not available, say so and give the shortlist as the result.
+4. Deep mode: if the environment can write files, offer to save the report as `design-ideas/YYYY-MM-DD-<topic>.md`.
+
+Output format: [references/output-template.md](references/output-template.md).
+
+## Pitfalls
+
+- Generating before the Frame exists. Ideas then solve a guessed problem.
+- One method only. Different methods reach different regions of the solution space.
+- Visual styling ideas (colors, fonts, radii). Out of scope unless they work as a functional signal, such as a status color.
+- Ideas copied from common patterns with no tie to this product's context.
+- Presenting assumptions about users as findings.
+
+## Checklist
+
+- [ ] Mode stated
+- [ ] All provided input read; evidence and assumptions labeled
+- [ ] Frame complete, with IFR and at least one contradiction where one exists
+- [ ] Methods from at least two of the three kinds, each with a reason
+- [ ] Every idea has ID, source, tag and the problem it solves
+- [ ] Zero-UI ideas present; at least a quarter `N` or `W`
+- [ ] Directions, shortlist and handoff to ideas-evaluator
