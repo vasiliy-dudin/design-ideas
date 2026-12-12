@@ -25,7 +25,6 @@ First describe, then judge.
 | Density | Too many choices at once, or too little information to decide? |
 | Consistency | Does this screen behave unlike similar screens in the product? |
 | Edge states | Empty, loading, error, long content, first use, power use |
-| Access | Can it be used with keyboard only, a screen reader, large text, one hand? Is the focus order the task order? Are tap targets big enough? |
 
 ### Code
 
