@@ -3,7 +3,7 @@ name: ideas-ideator
 description: "Use when a product designer wants many solution ideas for a product or UX problem: a user pain, a business goal, a weak or long flow, a feature to invent, where to place elements or navigation, or which component or interaction pattern to use. Triggers: \"give me ideas\", \"how could we solve\", \"what features could we build\", \"where should this go\", \"накидай идей\", \"как решить эту проблему\", \"какие фичи сделать\", \"куда это поставить\". Input may be text, screenshots, Figma, code or research notes. Keywords: TRIZ, ТРИЗ, contradictions, morphological analysis, SCAMPER, ideation. Not for visual styling (colors, typography, spacing) or for choosing among existing ideas (ideas-evaluator)."
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Ideas Ideator

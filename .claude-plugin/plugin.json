@@ -1,7 +1,7 @@
 {
   "name": "design-ideas",
   "description": "Generate many solution ideas for product and UX problems (features, flows, element placement, component choice) with TRIZ, morphological analysis and other methods, then evaluate and pick the best.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "vasiliy-dudin"
   },
