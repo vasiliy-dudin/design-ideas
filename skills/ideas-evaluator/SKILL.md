@@ -1,6 +1,6 @@
 ---
 name: ideas-evaluator
-description: "Use when the user has two or more product, feature or UX design ideas or concepts and needs to choose among them: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"how do we test these?\", \"выбери лучшие идеи\", \"что делать в первую очередь\", \"сравни концепции\", \"как проверить идею\". Ideas may come from ideas-ideator or any list: workshop notes, stakeholder suggestions, a design backlog. Keywords: prioritization, scoring, Pugh matrix, RICE, ICE, Kano, validation. Not for generating new ideas (ideas-ideator), visual design critique, or engineering backlogs unrelated to design."
+description: "Use when the user has two or more product, feature or UX design ideas or concepts and needs to choose among them: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"how do we test these?\", \"выбери лучшие идеи\", \"что делать в первую очередь\", \"сравни концепции\", \"как проверить идею\". Ideas may come from ideas-ideator or any list: workshop notes, stakeholder suggestions, a design backlog. Keywords: prioritization, scoring, Pugh matrix, RICE, ICE, Kano, cognitive walkthrough, heuristic evaluation, validation. Not for generating new ideas (ideas-ideator), visual design critique, or engineering backlogs unrelated to design."
 license: MIT
 metadata:
   version: "0.1.0"
@@ -20,6 +20,7 @@ Reply in the user's language. Name TRIZ terms (ideality, contradiction, compromi
 | Criteria and weights | Defaults from criteria.md, stated up front | Proposed, then confirmed or changed by the user |
 | Comparison with the baseline | Skipped unless asked | Pugh matrix for the top 8 |
 | Sensitivity check | One alternative weight set | Three alternative weight sets |
+| Usability check | Concept walkthrough for top ideas that change a flow | Walkthrough and heuristic check |
 | Risk | Riskiest assumption and one test per top idea | Pre-mortem for the top 3, experiment plan |
 
 State the mode in the first line and how to switch.
@@ -62,10 +63,11 @@ Use the criteria, 1-5 scales, anchors and default weights in [references/criteri
 1. **Pugh matrix** (deep mode or on request): compare the top 8 against the baseline, criterion by criterion: better (+), same (0), worse (-).
 2. **Sensitivity:** re-rank with alternative weight sets from criteria.md. Ideas that stay near the top in every set are robust; ideas that win only under one set depend on that priority, so say which.
 3. **Combinations:** check if two or three compatible top ideas make a stronger package (one fixes the other's weakness). Score the package as one idea.
+4. **Usability check:** for top ideas that change a flow or a screen, run the concept walkthrough; in deep mode also the heuristic check. Both are in [references/risk-and-validation.md](references/risk-and-validation.md). Adjust scores if they find a blocker.
 
 ## Step 5: Recommend
 
-1. **Top 3-5** with: why it wins (tied to the problem and success signal), its main weakness, and what it needs.
+1. **Top 3-5** with: why it wins (tied to the problem and success signal), its main weakness, what it needs, and whether it is a one-way or two-way door.
 2. **Portfolio:** label each top idea `quick win` (high value, low effort), `big bet` (high value, high effort or low confidence) or `foundation` (enables others).
 3. **Validation:** for each top idea, the riskiest assumption and the cheapest test that would show it is wrong. Use [references/risk-and-validation.md](references/risk-and-validation.md).
 4. **Deep mode:** pre-mortem for the top 3.
@@ -89,6 +91,6 @@ Output format: [references/output-template.md](references/output-template.md). A
 - [ ] Hard filter applied, rejected ideas listed with reasons
 - [ ] Triage done if more than 12 ideas; scores use the whole scale, every 5 and 1 justified
 - [ ] All remaining ideas scored; weights stated; estimates labeled
-- [ ] Sensitivity check done
-- [ ] Top 3-5 with rationale, weakness, riskiest assumption and cheapest test
+- [ ] Sensitivity check done; usability check for top ideas that change a flow
+- [ ] Top 3-5 with rationale, weakness, reversibility, riskiest assumption and cheapest test
 - [ ] Parking lot and rejected list

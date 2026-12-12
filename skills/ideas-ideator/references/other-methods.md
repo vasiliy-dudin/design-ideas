@@ -73,3 +73,20 @@ Look at the problem from several viewpoints, each giving 2-3 ideas. Keep critiqu
 | Business owner | What would make this pay for itself? |
 | Competitor or newcomer | How would a startup rebuild this from scratch? |
 | Skeptic | What do users quietly work around today? |
+| Extreme user | The heaviest and the lightest user, the one with 1 item and with 10,000, the one in a hurry and the one who reads everything |
+
+**Edge cases.** List the situations the design was not built for: first use, no data, huge data, slow network, interrupted task, shared device, wrong input, a second user on the same account. For each, ask what the ideal behavior would be. Ideas that serve the extremes often improve the common case too.
+
+**Design to the persona.** When there are 2-4 distinct user types, design the ideal solution for each one alone, ignoring the others. Then compare: ideas common to all personas are strong candidates; ideas that conflict reveal a contradiction to solve with separation principles (triz-core.md).
+
+## 9. Behavior levers (Fogg Behavior Model, B = MAP)
+
+A behavior happens when **motivation**, **ability** and a **prompt** meet at the same moment. When users do not do the target action, find the weak lever and generate ideas for it. Ability is usually the cheapest to change.
+
+| Lever | Questions | Idea directions |
+|---|---|---|
+| Ability | What costs the user time, money, physical effort, thought, social risk, or a break in routine? | Remove a step, prefill, smart defaults, do it for the user, split into smaller steps |
+| Motivation | Does the user see the gain now, or fear a loss? Do they see that others do it? | Show the benefit at the moment of action, preview the result, progress already made, social proof from real data |
+| Prompt | Is there a cue at the moment the user is able and motivated? | Prompt at the natural moment in the flow, tie the action to an existing habit, remind at the right time and channel |
+
+Behavioral nudges that fit here: defaults, commitment in small steps, endowed progress, framing of gains and losses, social proof. Use them only to help users do what they already want; false urgency, fake scarcity, hidden costs and shaming are deceptive patterns and are excluded.

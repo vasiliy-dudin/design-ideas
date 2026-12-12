@@ -64,6 +64,13 @@ Russian trigger cases:
 - R1: "Накидай идей: пользователи нашего B2B-дашборда не находят функцию экспорта отчётов, она спрятана в меню с тремя точками." -> ideas-ideator
 - R2: "Выбери лучшие из этих идей для экрана оплаты подписки: ... Что делать в первую очередь?" -> ideas-evaluator
 
+## Run after adding UX methods (2026-12-12)
+
+| Case | Skill invoked | Cost | Notes |
+|---|---|---|---|
+| B1 (12% of new users invite a teammate) | ideas-ideator | $0.55 | Chose behavior levers; causes split into prompt, motivation, ability; ideas tagged "Behavior levers: Prompt" |
+| E1 (4 checkout ideas, deep) | ideas-evaluator | $0.61 | Ran concept walkthrough and heuristic check with minor/major/blocker; one-way vs two-way door for each top idea |
+
 ## Overlap with other installed skills
 
 If `thinking-triz` or `ai-agent-skills` are installed, T1-T6 should still pick this plugin's skills, because their descriptions name product and UX problems explicitly. Note any case where another skill wins.

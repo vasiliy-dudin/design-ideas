@@ -123,6 +123,11 @@ Matrix parameters and principles for most of these are in triz-matrix.md, sectio
 
 ## 9. How might we
 
+Before writing the questions, check the level of the problem with an **abstraction ladder**:
+- Ask "Why?" to move up: "add autofill to the address field" -> "get a complete address" -> "deliver the order without friction". Higher questions open wider solutions (no address at all: pickup, digital delivery).
+- Ask "How else?" to move down: "deliver without friction" -> "reuse a known address", "take location from the device". Lower questions give concrete directions.
+- Pick the level that the constraints allow. Write questions on two levels when the right one is unclear.
+
 Write 3-5 questions from the key causes and contradictions.
 
 - Too broad: "How might we improve checkout?"

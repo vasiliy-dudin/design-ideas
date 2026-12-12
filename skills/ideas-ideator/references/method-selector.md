@@ -11,7 +11,7 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | C. Layout, placement and navigation | Morphological box (placement or navigation parameters), Separation in space and condition, 40 principles (#1, #3, #7, #17) | Analogies from physical spaces, Smart little people |
 | D. Component and pattern choice | Morphological box (component parameters), Separation by condition, Contradiction matrix | Pattern transfer from other products, Assumption reversal |
 | E. User vs business conflict | Technical and physical contradictions, Separation principles, Contradiction matrix, Resource analysis | Perspectives, Assumption reversal |
-| F. Metric and growth | Cause chain on the metric, IFR, Trends of evolution, Analogies from other industries | Reverse brainstorming, Constraint shift |
+| F. Metric and growth | Cause chain on the metric, Behavior levers, IFR, Trends of evolution, Analogies from other industries | Reverse brainstorming, Constraint shift |
 
 ## By situation
 
@@ -26,6 +26,9 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | An existing solution needs variants | SCAMPER | other-methods.md |
 | Need a view of what comes next for the product | System operator, Trends of evolution | triz-core.md, triz-advanced.md |
 | Someone already solved a similar problem elsewhere | Analogies and pattern transfer | other-methods.md |
+| Users can but do not take an action (sign up, invite, pay, return) | Behavior levers | other-methods.md |
+| Several distinct user types, or the design breaks in unusual situations | Design to the persona, Edge cases | other-methods.md |
+| The problem may be framed too narrowly or too broadly | Abstraction ladder | problem-framing.md |
 | The problem is hard and core to the product (deep mode only) | Condensed ARIZ | triz-advanced.md |
 
 ## Reference files
@@ -40,7 +43,7 @@ Pick methods from at least two of the three kinds: **contradiction** (TRIZ), **s
 | triz-glossary.md | English and Russian names of all TRIZ terms |
 | example.md | A shortened real quick-mode answer |
 | morphological-analysis.md | Morphological box, consistency check, ready parameter sets for layouts and components |
-| other-methods.md | SCAMPER, analogies and pattern transfer, reverse brainstorming, assumption reversal, constraint shift, quantity sprint, perspectives |
+| other-methods.md | Jobs-to-be-done gaps, SCAMPER, analogies and pattern transfer, reverse brainstorming, assumption reversal, constraint shift, quantity sprint, perspectives with edge cases and design to the persona, behavior levers |
 
 ## Default sets
 
