@@ -3,7 +3,7 @@ name: ideas-evaluator
 description: "Use when the user has two or more product, feature or UX design ideas or concepts and needs to choose among them: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"which of these is best\", \"какой вариант лучше\", \"how do we test these?\", \"выбери лучшие идеи\", \"что делать в первую очередь\", \"сравни концепции\", \"как проверить идею\". Ideas may come from ideas-ideator or any list: workshop notes, stakeholder suggestions, a design backlog. Keywords: prioritization, scoring, Pugh matrix, RICE, ICE, Kano, cognitive walkthrough, heuristic evaluation, validation. Not for generating new ideas (ideas-ideator), visual design critique, or engineering backlogs unrelated to design."
 license: MIT
 metadata:
-  version: "0.2.3"
+  version: "0.2.5"
 ---
 
 # Ideas Evaluator
@@ -29,18 +29,18 @@ State the chosen mode and priority in the first line.
 
 Before reading files or scoring, settle how to work.
 
-1. **Depth** (single choice): (a) Quick: scores, top 3-5, the cheapest test for each; (b) Deep: Pugh matrix against the baseline, heuristic check, pre-mortem.
-2. **What matters most in the choice** (single choice): (a) balance (default weights); (b) value for users; (c) the business metric; (d) cheap and safe to build. These map to the weight sets in criteria.md.
+1. **Depth** (single choice): (a) Quick: the best 3-5 ideas and a cheap test for each; (b) Deep: also a comparison with the current solution, a usability check and a look at how each pick could fail.
+2. **What matters most in the choice** (single choice): (a) a balance of everything; (b) value for users; (c) the business metric; (d) cheap and safe to build. These map to the weight sets in criteria.md.
 
 Defaults: quick and balance; deep when the decision is costly or stakeholders disagree. When ideas-ideator ran first, reuse its depth and ask only about priority.
 
 **How to ask.** Ask all open questions at once, before any other work, in one message. If the environment has a tool for multiple-choice questions (for example AskUserQuestion in Claude Code, a question or input tool in Claude or ChatGPT apps, request_user_input in Codex), use it: one question per item, the options below, single or multiple choice as marked. Otherwise write each question with lettered options and say the user can answer in one line ("1b, 2ac"). Add no other text to the message.
 
-**Ask only what is unclear.** Skip a question when the request or the conversation already answers it: words like "quick", "briefly", "a few ideas", "deep", "step by step", "thoroughly", "only UI", "evaluate them too", "no questions". If every question is answered, skip the step. If no one can answer (an automated or non-interactive run), use the defaults and say so in the first line.
+**Ask only what is unclear.** Skip a question when the request or the conversation already answers it: words like "quick", "briefly", "a few ideas", "deep", "step by step", "thoroughly", "only UI", "evaluate them too", "no questions". If every question is answered, skip the step. If no one can answer (an automated or non-interactive run), use the defaults and add "(default)" to the mode line.
 
 ## End of every answer
 
-End every answer, including each pause in deep mode, with **one short question about the next step and 2-4 answer options**. Nothing else asks the user for input: no "what I need from you" paragraph, no list of what could be changed, no instructions on how to reply.
+End every answer with **one short question about the next step and 2-4 answer options**. Nothing else asks the user for input: no "what I need from you" paragraph, no list of what could be changed, no instructions on how to reply.
 
 - **Question:** up to 6 words, in the user's language ("Is the frame right?" / "Рамка верна?").
 - **Options:** 1-4 words each, written as the user's reply, the recommended one first ("Yes, continue" / "Да, дальше").
@@ -58,7 +58,7 @@ Read in one parallel step at the start: [references/criteria.md](references/crit
 
 ## Step 1: Context
 
-The evaluation needs: the problem, the user, constraints, the success signal and the current solution (baseline). Take them from the ideas-ideator Frame if it exists. Otherwise extract them from the conversation or files. If something essential is missing, add at most 2 context questions to the Step 0 questions instead of asking later. Label anything inferred as an assumption.
+The evaluation needs: the problem, the user, constraints, the success signal and the current solution (baseline). Take them from the ideas-ideator Frame if it exists, and do not repeat it in the answer. Otherwise extract them from the conversation or files. If something essential is missing, add at most 2 context questions to the Step 0 questions instead of asking later. Label anything inferred as an assumption.
 
 If nothing exists yet (a new feature), the baseline is **doing nothing**: what users do today instead (their workaround, a competitor, a spreadsheet). Every idea must beat that.
 
@@ -107,6 +107,8 @@ Use the criteria, 1-5 scales, anchors and default weights in [references/criteri
 5. **Parking lot:** 2-5 promising ideas not chosen now, and what would bring them back.
 6. **Rejected:** from the hard filter, with reasons.
 
+Put the result first: the answer opens with a Summary (what to build first, then, the first test, the cut line) and follows the section order in output-template.md.
+
 Output format: [references/output-template.md](references/output-template.md). In deep mode, if the environment can write files, add "Save report" to the last options.
 
 ## Pitfalls
@@ -130,3 +132,4 @@ Output format: [references/output-template.md](references/output-template.md). I
 - [ ] Sensitivity check done; usability check for top ideas that change a flow
 - [ ] Top 3-5 with rationale, weakness, reversibility, riskiest assumption and cheapest test
 - [ ] Parking lot and rejected list
+- [ ] Answer follows output-template.md: Summary first, plain words, no empty sections

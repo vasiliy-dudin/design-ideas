@@ -6,56 +6,56 @@ Shortened from a real run, with scores spread over the whole scale as the anchor
 
 ---
 
-**Mode:** Quick. **Priority:** balance.
+**Mode:** quick, balanced priorities
 
-## Context
-- **Problem:** new signups land in an empty workspace and leave before getting value.
-- **Success signal (assumption):** activation = a real project with 5+ tasks and 1+ invited teammate within 7 days.
-- **Baseline (assumption):** signup leads straight to an empty dashboard.
-- **Assumptions:** self-serve teams, collaboration drives retention.
-
-## Filtered out
-None. Two overlaps noted: template gallery (I-02) and sample project (I-06) both solve the blank page.
-
-## Scores
-Weights: user value 25, business value 20, problem fit 20, ease 15, confidence 10, safety 10. Scores are estimates from the list, not from your data.
-
-| Rank | ID | Idea | User | Business | Fit | Ease | Conf. | Safety | Total |
-|---|---|---|---|---|---|---|---|---|---|
-| 1 | P-1 | Package: role question -> recommended template | 4 | 4 | 5 | 3 | 4 | 4 | 4.1 |
-| 2 | I-05 | Invite teammates after first project | 3 | 5 | 4 | 4 | 4 | 3 | 3.9 |
-| 3 | I-03 | Import from Trello | 4 | 4 | 5 | 2 | 3 | 3 | 3.7 |
-| 4 | I-04 | Checklist widget | 3 | 3 | 3 | 4 | 4 | 5 | 3.5 |
-| ... | | | | | | | | | |
-| 10 | I-07 | Welcome video | 1 | 1 | 1 | 4 | 2 | 5 | 2.0 |
-
-Justifications for extremes: P-1 fit 5, it removes the root cause (empty workspace). I-05 business 5, each invite brings a new user. I-07 user value 1, explains the interface but creates no value. I-04 safety 5, nothing blocks the user and it is easy to remove.
-
-## Sensitivity
-| ID | Default | Cheap and safe |
-|---|---|---|
-| P-1 | 1 | 1 |
-| I-05 | 2 | 2 |
-| I-03 | 3 | 6 |
-| I-04 | 4 | 3 |
-
-Robust: P-1, I-05. Depends on priorities: I-03 wins third place only if you accept higher effort.
+## Summary
+1. **Role question and template** (P-1): build first; it removes the empty workspace, the root cause.
+2. **Invite after the first project** (I-05): next; each invite brings a new user.
+3. **Checklist widget** (I-04): cheap support for the first two.
+- **First test:** A/B test against the empty dashboard; wrong if template users do not add 5+ own tasks more often, or signup completion drops by more than 3%.
 
 ## Recommendation
-### 1. Role question -> recommended template (quick win)
-- **Why:** removes the empty workspace, the root cause; users keep the project instead of deleting sample data.
-- **Weakness:** templates need upkeep; a bad recommendation feels worse than none.
-- **Riskiest assumption:** users keep and use the template project.
-- **Cheapest test:** We believe template-started projects get real tasks. We will A/B test empty dashboard vs role question + template. It is wrong if template users do not add 5+ own tasks more often than control, or signup completion drops by more than 3%.
 
-### 2. Invite teammates after the first project (foundation)
+### 1. Role question and template (P-1, quick win)
+- **Weakness:** templates need upkeep; a wrong recommendation feels worse than none.
+- **Test:** We believe template-started projects get real tasks. We will A/B test it against the empty dashboard. It is wrong if template users do not add 5+ own tasks more often.
+- **Would change the pick:** most signups arriving with data to import (Trello, Jira).
+
+### 2. Invite after the first project (I-05, foundation)
 ...
 
-### 3. Checklist widget (quick win)
+### 3. Checklist widget (I-04, quick win)
 ...
+
+## Scores
+| Rank | Idea | Total | Main reason |
+|---|---|---|---|
+| 1 | Role question and template (P-1) | 4.1 | Removes the root cause |
+| 2 | Invite after the first project (I-05) | 3.9 | Each invite brings a user |
+| 3 | Import from Trello (I-03) | 3.7 | Strong fit, high effort |
+| 4 | Checklist widget (I-04) | 3.5 | Cheap and safe |
+
+Not in the top: I-06 sample project (3.0), I-09 email drip (2.8), I-07 welcome video (2.0) and 3 more.
+
+### By criterion
+Weights: user value 25, business value 20, fit 20, ease 15, confidence 10, safety 10. Scores are estimates from the list, not from your data.
+
+| ID | Value | Business | Fit | Ease | Confidence | Safety |
+|---|---|---|---|---|---|---|
+| P-1 | 4 | 4 | 5 | 3 | 4 | 4 |
+| I-05 | 3 | 5 | 4 | 4 | 4 | 3 |
+| I-03 | 4 | 4 | 5 | 2 | 3 | 3 |
+| I-04 | 3 | 3 | 3 | 4 | 4 | 5 |
+
+Extreme scores: P-1 fit 5, removes the root cause; I-05 business 5, each invite brings a new user; I-07 value 1, explains the interface but adds no value.
+Sensitivity: P-1 and I-05 stay on top under every weight set; I-03 takes third place only if effort does not matter.
+
+## Risks and checks
+- Role question and template (P-1): riskiest assumption, users keep the template project. Reversible behind a flag.
+- Invite step (I-05): walkthrough step 1, an invite before any project feels premature (major); show it after the first project.
 
 ## Parking lot
-- **Trello import (I-03):** bring back if more than about 20% of signups come from Trello; check demand first with a fake "Import from Trello" button.
-- **Live chat (I-10):** for high-value team plans; test with one person staffing it by hand for 2 weeks.
+- Trello import (I-03): comes back if more than about 20% of signups come from Trello; check demand with a fake "Import from Trello" button.
+- Live chat (I-10): for high-value team plans; test with one person staffing it by hand for 2 weeks.
 
 What next? — Plan the tests / Go deeper / Done

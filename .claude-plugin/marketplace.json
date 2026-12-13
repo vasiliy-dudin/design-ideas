@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Product design ideation and idea evaluation: TRIZ, morphological analysis and other systematic methods for finding and choosing solutions to user and business problems.",
-    "version": "0.2.3"
+    "version": "0.2.5"
   },
   "plugins": [
     {
       "name": "design-ideas",
       "source": "./",
       "description": "Generate many solution ideas for product and UX problems (features, flows, element placement, component choice) with TRIZ, morphological analysis and other methods, then evaluate and pick the best.",
-      "version": "0.2.3"
+      "version": "0.2.5"
     }
   ]
 }
