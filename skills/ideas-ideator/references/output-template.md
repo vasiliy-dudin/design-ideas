@@ -51,4 +51,5 @@ The last line is the question from "End of every answer" in SKILL.md; with a que
 - **Source** names the exact mechanism: principle number and name, separation type, morphological cell combination, SCAMPER letter, analogy domain.
 - **Tag**: `F`, `N` or `W`; add `compromise` when the idea only trades one quality for another.
 - **Solves** points to an item in the Frame: a root cause, a contradiction or a "How might we".
-- In deep mode, show the Ideas section method by method, with a pause after each method, then regroup into directions at the end.
+- In deep mode, give all ideas in one answer as **one table** with a Direction column instead of a section per direction: `| ID | Direction | Idea | How it works | Source | Tag | Solves |`, sorted by direction. Put working material that does not fit that shape (a morphological box, matrix cells used) in its own short table before it.
+- If the environment can create an interactive table or spreadsheet (for example a Claude artifact or sheet), put the full idea table there and keep the Frame, the shortlist and the last question in the message. Otherwise use a markdown table.
