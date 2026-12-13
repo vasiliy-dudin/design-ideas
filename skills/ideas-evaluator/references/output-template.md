@@ -50,8 +50,9 @@ Robust: I-02, I-11. Depends on priorities: I-07 (wins only if cost matters most)
 ## Parking lot
 - I-14 <name>: strong value, blocked by ...; revisit when ...
 
-## Next step
-...
+What next? — Plan the tests / Go deeper / Done
 ```
+
+The last line is the question from "End of every answer" in SKILL.md; with a question tool, ask it there instead.
 
 Deep mode adds a **Pugh matrix** section after Scores, a **Heuristic check** list (heuristic, step, severity) under each usability check, and a **Pre-mortem** section after Recommendation.

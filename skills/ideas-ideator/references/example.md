@@ -57,5 +57,4 @@ Shortened from a real run: 2 of 6 directions shown, 30 ideas in the full answer.
 3. **I-06 One search line:** resolves the physical contradiction: the user sees one field, the system stores nine.
 4. **I-23 Cost before address:** removes a separate cause no form change can fix.
 
-## Next step
-Run **ideas-evaluator** on all 30 ideas to filter, score and rank them?
+Evaluate the ideas? — Evaluate / More ideas / Done

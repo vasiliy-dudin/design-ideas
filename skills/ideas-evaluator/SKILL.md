@@ -1,9 +1,9 @@
 ---
 name: ideas-evaluator
-description: "Use when the user has two or more product, feature or UX design ideas or concepts and needs to choose among them: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"how do we test these?\", \"выбери лучшие идеи\", \"что делать в первую очередь\", \"сравни концепции\", \"как проверить идею\". Ideas may come from ideas-ideator or any list: workshop notes, stakeholder suggestions, a design backlog. Keywords: prioritization, scoring, Pugh matrix, RICE, ICE, Kano, cognitive walkthrough, heuristic evaluation, validation. Not for generating new ideas (ideas-ideator), visual design critique, or engineering backlogs unrelated to design."
+description: "Use when the user has two or more product, feature or UX design ideas or concepts and needs to choose among them: \"which should we build first?\", \"pick the best ones\", \"rank these ideas\", \"compare these concepts\", \"which option is better\", \"which of these is best\", \"какой вариант лучше\", \"how do we test these?\", \"выбери лучшие идеи\", \"что делать в первую очередь\", \"сравни концепции\", \"как проверить идею\". Ideas may come from ideas-ideator or any list: workshop notes, stakeholder suggestions, a design backlog. Keywords: prioritization, scoring, Pugh matrix, RICE, ICE, Kano, cognitive walkthrough, heuristic evaluation, validation. Not for generating new ideas (ideas-ideator), visual design critique, or engineering backlogs unrelated to design."
 license: MIT
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Ideas Evaluator
@@ -37,6 +37,20 @@ Defaults: quick and balance; deep when the decision is costly or stakeholders di
 **How to ask.** Ask all open questions at once, before any other work, in one message. If the environment has a tool for multiple-choice questions (for example AskUserQuestion in Claude Code, a question or input tool in Claude or ChatGPT apps, request_user_input in Codex), use it: one question per item, the options below, single or multiple choice as marked. Otherwise write each question with lettered options and say the user can answer in one line ("1b, 2ac"). Add no other text to the message.
 
 **Ask only what is unclear.** Skip a question when the request or the conversation already answers it: words like "quick", "briefly", "a few ideas", "deep", "step by step", "thoroughly", "only UI", "evaluate them too", "no questions". If every question is answered, skip the step. If no one can answer (an automated or non-interactive run), use the defaults and say so in the first line.
+
+## End of every answer
+
+End every answer, including each pause in deep mode, with **one short question about the next step and 2-4 answer options**. Nothing else asks the user for input: no "what I need from you" paragraph, no list of what could be changed, no instructions on how to reply.
+
+- **Question:** up to 6 words, in the user's language ("Is the frame right?" / "Рамка верна?").
+- **Options:** 1-4 words each, written as the user's reply, the recommended one first ("Yes, continue" / "Да, дальше").
+- If the environment has a multiple-choice question tool, ask through it so the user clicks instead of typing. Otherwise make the last line `<question> — <option> / <option> / <option>`.
+- The user can always type something else; do not say so.
+
+| Moment | Question | Options |
+|---|---|---|
+| Weights shown for confirmation (deep) | Are the weights right? | Yes, score / Change weights |
+| After the recommendation | What next? | Plan the tests / Go deeper / Done (deep: add Save report) |
 
 ## Loading files
 
@@ -93,7 +107,7 @@ Use the criteria, 1-5 scales, anchors and default weights in [references/criteri
 5. **Parking lot:** 2-5 promising ideas not chosen now, and what would bring them back.
 6. **Rejected:** from the hard filter, with reasons.
 
-Output format: [references/output-template.md](references/output-template.md). In deep mode, offer to save the report as a file if the environment can write files.
+Output format: [references/output-template.md](references/output-template.md). In deep mode, if the environment can write files, add "Save report" to the last options.
 
 ## Pitfalls
 
@@ -108,6 +122,7 @@ Output format: [references/output-template.md](references/output-template.md). I
 
 - [ ] Setup questions asked only where the request left them open; mode and priority stated
 - [ ] Context and baseline known or labeled as assumptions
+- [ ] The answer ends with one short question and 2-4 options
 - [ ] Ideas normalized, deduplicated, with IDs
 - [ ] Hard filter applied, rejected ideas listed with reasons
 - [ ] Triage done if more than 12 ideas; scores use the whole scale, every 5 and 1 justified

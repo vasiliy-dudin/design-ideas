@@ -3,7 +3,7 @@ name: ideas-ideator
 description: "Use when a product designer wants many solution ideas for a product or UX problem: a user pain, a business goal, a weak or long flow, a feature to invent, where to place elements or navigation, or which component or interaction pattern to use. Triggers: \"give me ideas\", \"how could we solve\", \"help me solve this UX problem step by step\", \"users can't find X\", \"what features could we build\", \"where should this go\", \"накидай идей\", \"как решить эту проблему\", \"какие фичи сделать\", \"куда это поставить\". Input may be text, screenshots, Figma, code or research notes. Keywords: TRIZ, ТРИЗ, contradictions, morphological analysis, SCAMPER, ideation. Not for visual styling (colors, typography, spacing) or for choosing among existing ideas (ideas-evaluator)."
 license: MIT
 metadata:
-  version: "0.2.1"
+  version: "0.2.2"
 ---
 
 # Ideas Ideator
@@ -39,6 +39,22 @@ Default depth: quick, or deep when the problem is vague, disputed or bundles sev
 **Ask only what is unclear.** Skip a question when the request or the conversation already answers it: words like "quick", "briefly", "a few ideas", "deep", "step by step", "thoroughly", "only UI", "evaluate them too", "no questions". If every question is answered, skip the step. If no one can answer (an automated or non-interactive run), use the defaults and say so in the first line.
 
 The focus answer narrows generation: keep at least a few ideas outside the chosen kinds only when they clearly beat the chosen ones, and mark them.
+
+## End of every answer
+
+End every answer, including each pause in deep mode, with **one short question about the next step and 2-4 answer options**. Nothing else asks the user for input: no "what I need from you" paragraph, no list of what could be changed, no instructions on how to reply.
+
+- **Question:** up to 6 words, in the user's language ("Is the frame right?" / "Рамка верна?").
+- **Options:** 1-4 words each, written as the user's reply, the recommended one first ("Yes, continue" / "Да, дальше").
+- If the environment has a multiple-choice question tool, ask through it so the user clicks instead of typing. Otherwise make the last line `<question> — <option> / <option> / <option>`.
+- The user can always type something else; do not say so.
+
+| Moment | Question | Options |
+|---|---|---|
+| After the Frame (deep) | Is the frame right? | Yes, choose methods / Fix the frame |
+| After method choice (deep) | Run these methods? | Yes / Change methods |
+| After each method (deep) | Next: <method>? | Yes, next / More here / Enough, shortlist |
+| After the shortlist | Evaluate the ideas? | Evaluate / More ideas / Done (deep: add Save report) |
 
 ## Loading files
 
@@ -78,7 +94,7 @@ Follow [references/problem-framing.md](references/problem-framing.md). Produce o
 - 3-5 "How might we" questions
 - Problem type (A-F, used by the method selector)
 
-In deep mode, show the Frame and ask the user to correct it before going on.
+In deep mode, show the Frame and stop with the question "Is the frame right?" (End of every answer).
 
 ## Step 3: Choose methods
 
@@ -110,8 +126,8 @@ Apply each method from its reference file, loaded as described in Loading files.
 
 1. Group ideas into 4-7 **directions** (clusters with a name).
 2. Shortlist 5-8 candidates, each with one line tying it to the Frame (which contradiction or root cause it removes).
-3. Hand off: if the user chose evaluation in Step 0, run the `ideas-evaluator` skill on the full list now, reusing the Frame and the chosen depth. Otherwise offer it in one line. If that skill is not available, say so and give the shortlist as the result.
-4. Deep mode: if the environment can write files, offer to save the report as `design-ideas/YYYY-MM-DD-<topic>.md`.
+3. Hand off: if the user chose evaluation in Step 0, run the `ideas-evaluator` skill on the full list now, reusing the Frame and the chosen depth. Otherwise end with "Evaluate the ideas?". If that skill is not available, say so and give the shortlist as the result.
+4. Deep mode: if the environment can write files, add "Save report" to the last options; on that answer save it as `design-ideas/YYYY-MM-DD-<topic>.md`.
 
 Output format: [references/output-template.md](references/output-template.md).
 
@@ -126,6 +142,7 @@ Output format: [references/output-template.md](references/output-template.md).
 ## Checklist
 
 - [ ] Setup questions asked only where the request left them open; mode and focus stated
+- [ ] The answer ends with one short question and 2-4 options
 - [ ] All provided input read; evidence and assumptions labeled
 - [ ] Frame complete, with IFR and at least one contradiction where one exists
 - [ ] Methods from at least two of the three kinds, each with a reason

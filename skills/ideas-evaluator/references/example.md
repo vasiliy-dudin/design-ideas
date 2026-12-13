@@ -57,3 +57,5 @@ Robust: P-1, I-05. Depends on priorities: I-03 wins third place only if you acce
 ## Parking lot
 - **Trello import (I-03):** bring back if more than about 20% of signups come from Trello; check demand first with a fake "Import from Trello" button.
 - **Live chat (I-10):** for high-value team plans; test with one person staffing it by hand for 2 weeks.
+
+What next? — Plan the tests / Go deeper / Done

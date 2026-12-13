@@ -100,6 +100,14 @@ example.md is no longer read by default; input-reading.md is read only for scree
 
 Headless runs cannot show the interactive picker; in Claude Code and apps with a question tool the same questions should appear as options.
 
+## End-of-answer question (2026-12-13)
+
+| Case | Last line |
+|---|---|
+| D1: deep, Russian, stops after the Frame | "Рамка верна? — Да, к методам / Поправить рамку" |
+| K1: quick, Russian, full answer | "Оценить идеи? — Оценить / Ещё идей / Готово" |
+| E2: "Quick pick… which of these is best" (4 ideas) | Skill not invoked, even after adding the trigger; the model answered directly |
+
 ## Overlap with other installed skills
 
 If `thinking-triz` or `ai-agent-skills` are installed, T1-T6 should still pick this plugin's skills, because their descriptions name product and UX problems explicitly. Note any case where another skill wins.

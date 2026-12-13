@@ -40,9 +40,10 @@ Use this structure. Write it in the user's language. Keep idea rows short: detai
 1. **I-02 <name>**: removes the physical contradiction instead of trading fields for data.
 2. ...
 
-## Next step
-Run **ideas-evaluator** on all N ideas to filter, score and rank them?
+Evaluate the ideas? — Evaluate / More ideas / Done
 ```
+
+The last line is the question from "End of every answer" in SKILL.md; with a question tool, ask it there instead.
 
 ## Rules
 
