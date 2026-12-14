@@ -25,6 +25,7 @@ Repository: https://github.com/vasiliy-dudin/design-ideas. License: MIT.
 | `evals/cases.md` | Trigger cases, behavior checks and results of past runs |
 | `NOTICE.md` | Attribution for adapted MIT sources |
 | `dist/` | Build output. Ignored by git |
+| `.gitattributes` | `export-ignore` rules: the GitHub "Download ZIP" archive holds one plugin (both manifests, `skills/`, README, LICENSE, NOTICE) that Claude and ChatGPT accept on upload. Exclude every new marketplace file or tooling folder here |
 
 ## Rules for editing skills
 

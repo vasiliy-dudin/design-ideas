@@ -1,0 +1,8 @@
+# Keep the GitHub "Download ZIP" archive a single plugin that Claude and ChatGPT accept on upload.
+.claude-plugin/marketplace.json export-ignore
+.agents/ export-ignore
+.claude/ export-ignore
+evals/ export-ignore
+scripts/ export-ignore
+.gitignore export-ignore
+.gitattributes export-ignore
